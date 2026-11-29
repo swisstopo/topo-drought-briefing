@@ -2,13 +2,13 @@
   "canton_id": 19,
   "canton_name_de": "Aargau",
   "canton_name_fr": "Argovie",
-  "data_timestamp": "2026-11-28T00:00:00",
+  "data_timestamp": "2026-11-29T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-11-28T00:00:00",
+      "data_timestamp": "2026-11-29T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.09,
@@ -20,7 +20,7 @@
       "pct_critical": 0.038461538461538464,
       "spi_3m_percentile": 54,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -51,21 +51,21 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 45.66199999999999,
+          "current_value": 41.0045,
           "low_flow_threshold": 6.34,
           "min_value": 2.008
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 8.1412,
+          "current_value": 7.228333333333333,
           "low_flow_threshold": 1.139,
           "min_value": 0.193
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 9.502600000000001,
+          "current_value": 8.464833333333333,
           "low_flow_threshold": 1.183,
           "min_value": 0.269
         }
@@ -74,7 +74,7 @@
     {
       "region_id": 33,
       "region_name_de": "Unteres Emmental",
-      "data_timestamp": "2026-11-28T00:00:00",
+      "data_timestamp": "2026-11-29T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": -0.31,
@@ -86,7 +86,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 36,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -119,7 +119,7 @@
         {
           "station_id": "2500",
           "station_name": "Ittigen (2500)",
-          "current_value": 0.9014,
+          "current_value": 0.8423333333333334,
           "low_flow_threshold": 0.579,
           "min_value": 0.374
         }
@@ -128,7 +128,7 @@
     {
       "region_id": 37,
       "region_name_de": "Oberaargau",
-      "data_timestamp": "2026-11-28T00:00:00",
+      "data_timestamp": "2026-11-29T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.37,
@@ -140,7 +140,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 35,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -173,14 +173,14 @@
         {
           "station_id": "2450",
           "station_name": "Zofingen (2450)",
-          "current_value": 8.686,
+          "current_value": 7.698,
           "low_flow_threshold": 2.829,
           "min_value": 1.429
         },
         {
           "station_id": "2471",
           "station_name": "Murgenthal, Walliswil (2471)",
-          "current_value": 4.633799999999999,
+          "current_value": 4.171166666666667,
           "low_flow_threshold": 1.938,
           "min_value": 1.078
         }
@@ -189,7 +189,7 @@
     {
       "region_id": 39,
       "region_name_de": "Freiamt",
-      "data_timestamp": "2026-11-28T00:00:00",
+      "data_timestamp": "2026-11-29T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.45,
@@ -201,7 +201,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 32,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -234,21 +234,21 @@
         {
           "station_id": "2416",
           "station_name": "Hitzkirch, Richensee (2416)",
-          "current_value": 0.2946,
+          "current_value": 0.29883333333333334,
           "low_flow_threshold": 0.567,
           "min_value": 0.145
         },
         {
           "station_id": "2417",
           "station_name": "Oberkirch (2417)",
-          "current_value": 0.336,
+          "current_value": 0.3383333333333334,
           "low_flow_threshold": 0.481,
           "min_value": 0.076
         },
         {
           "station_id": "ZH572",
           "station_name": "Dietikon (ZH572)",
-          "current_value": 1.4858,
+          "current_value": 1.3278333333333334,
           "low_flow_threshold": 0.43,
           "min_value": 0.144
         }
@@ -257,7 +257,7 @@
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-11-28T00:00:00",
+      "data_timestamp": "2026-11-29T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.09,
@@ -269,7 +269,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 52,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -300,21 +300,21 @@
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 6.941800000000001,
+          "current_value": 6.238833333333333,
           "low_flow_threshold": 2.529,
           "min_value": 1.159
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.5968,
+          "current_value": 0.5313333333333333,
           "low_flow_threshold": 0.238,
           "min_value": 0.096
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 3.0148,
+          "current_value": 2.714,
           "low_flow_threshold": 1.54,
           "min_value": 0.582
         }
@@ -336,7 +336,7 @@
     "3": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9400000000000001,
     "missing_columns": [
       "vhi"
