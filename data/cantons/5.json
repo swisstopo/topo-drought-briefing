@@ -2,33 +2,35 @@
   "canton_id": 5,
   "canton_name_de": "Schwyz",
   "canton_name_fr": "Schwytz",
-  "data_timestamp": "2026-11-29T00:00:00",
+  "data_timestamp": "2026-11-30T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 43,
       "region_name_de": "Zürichseebecken",
-      "data_timestamp": "2026-11-29T00:00:00",
+      "data_timestamp": "2026-11-30T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": -0.72,
-      "soil_moisture_pct": 99.6,
+      "spi_3m": -0.48,
+      "soil_moisture_pct": 99.7,
       "vhi": null,
-      "cdi_trend": -1,
-      "spi_3m_delta": -0.020000000000000018,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.24,
       "vhi_delta": 0.0,
       "pct_critical": 0.23076923076923078,
-      "spi_3m_percentile": 23,
+      "spi_3m_percentile": 31,
       "quality": {
-        "data_age_days": 1,
-        "coverage_pct": 1.0,
-        "missing_columns": [],
+        "data_age_days": 0,
+        "coverage_pct": 0.9,
+        "missing_columns": [
+          "vhi"
+        ],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "ok"
+        "overall": "warning"
       },
-      "precip_sum_1m": 139.4,
-      "precip_sum_3m": 261.6,
+      "precip_sum_1m": 145.2,
+      "precip_sum_3m": 270.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -51,7 +53,7 @@
         {
           "station_id": "ZH582",
           "station_name": "Rüti (ZH582)",
-          "current_value": 3.7526666666666664,
+          "current_value": 3.3841428571428573,
           "low_flow_threshold": 0.912,
           "min_value": 0.391
         }
@@ -60,27 +62,29 @@
     {
       "region_id": 44,
       "region_name_de": "östliche Zentralschweiz",
-      "data_timestamp": "2026-11-29T00:00:00",
+      "data_timestamp": "2026-11-30T00:00:00",
       "source": "api",
-      "cdi": 2,
-      "spi_3m": -0.91,
-      "soil_moisture_pct": 99.6,
+      "cdi": 1,
+      "spi_3m": -0.63,
+      "soil_moisture_pct": 99.3,
       "vhi": null,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.20000000000000007,
+      "spi_3m_delta": 0.28,
       "vhi_delta": 0.0,
       "pct_critical": 0.09615384615384616,
-      "spi_3m_percentile": 17,
+      "spi_3m_percentile": 24,
       "quality": {
-        "data_age_days": 1,
-        "coverage_pct": 1.0,
-        "missing_columns": [],
+        "data_age_days": 0,
+        "coverage_pct": 0.9,
+        "missing_columns": [
+          "vhi"
+        ],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "ok"
+        "overall": "warning"
       },
-      "precip_sum_1m": 160.0,
-      "precip_sum_3m": 312.4,
+      "precip_sum_1m": 160.7,
+      "precip_sum_3m": 324.2,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -103,28 +107,28 @@
         {
           "station_id": "2084",
           "station_name": "Ingenbohl (2084)",
-          "current_value": 14.5285,
+          "current_value": 13.586571428571428,
           "low_flow_threshold": 5.159,
           "min_value": 1.322
         },
         {
           "station_id": "2300",
           "station_name": "Euthal, Rüti (2300)",
-          "current_value": 2.4099999999999997,
+          "current_value": 2.2361428571428568,
           "low_flow_threshold": 0.527,
           "min_value": 0.161
         },
         {
           "station_id": "2604",
           "station_name": "Biberbrugg (2604)",
-          "current_value": 1.6426666666666667,
+          "current_value": 1.4867142857142857,
           "low_flow_threshold": 0.293,
           "min_value": 0.084
         },
         {
           "station_id": "2609",
           "station_name": "Einsiedeln (2609)",
-          "current_value": 2.2468333333333335,
+          "current_value": 2.0221428571428572,
           "low_flow_threshold": 0.573,
           "min_value": 0.183
         }
@@ -144,19 +148,21 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
-    "coverage_pct": 1.0,
-    "missing_columns": [],
+    "data_age_days": 0,
+    "coverage_pct": 0.9,
+    "missing_columns": [
+      "vhi"
+    ],
     "outlier_flags": [],
     "is_stale": false,
-    "overall": "ok"
+    "overall": "warning"
   },
-  "n_regions_dry": 1,
-  "cdi_min_dry": 2,
-  "cdi_max_dry": 2,
-  "cdi_situation_delta": -1,
-  "mean_precip_sum_1m": 149.7,
-  "mean_precip_sum_3m": 287.0,
+  "n_regions_dry": 0,
+  "cdi_min_dry": null,
+  "cdi_max_dry": null,
+  "cdi_situation_delta": 0,
+  "mean_precip_sum_1m": 152.9,
+  "mean_precip_sum_3m": 297.1,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
