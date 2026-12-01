@@ -2,17 +2,17 @@
   "canton_id": 7,
   "canton_name_de": "Nidwalden",
   "canton_name_fr": "Nidwald",
-  "data_timestamp": "2026-11-30T00:00:00",
+  "data_timestamp": "2026-12-01T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 40,
       "region_name_de": "westliche Zentralschweiz",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": -0.16,
-      "soil_moisture_pct": 99.0,
+      "soil_moisture_pct": 98.9,
       "vhi": null,
       "cdi_trend": 0,
       "spi_3m_delta": 0.30999999999999994,
@@ -20,7 +20,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 42,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 173.1,
-      "precip_sum_3m": 316.2,
+      "precip_sum_1m": 173.0,
+      "precip_sum_3m": 316.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -45,37 +45,37 @@
       "vhi_index": 1,
       "discharge": {
         "n_total": 4,
-        "n_low": 0,
+        "n_low": 1,
         "n_very_low": 0,
-        "pct_low": 0
+        "pct_low": 25
       },
       "hydro_stations": [
         {
           "station_id": "2102",
           "station_name": "Sarnen (2102)",
-          "current_value": 10.421857142857144,
-          "low_flow_threshold": 6.011,
+          "current_value": 9.344,
+          "low_flow_threshold": 6.076,
           "min_value": 2.093
         },
         {
           "station_id": "2436",
           "station_name": "Alpnach, Chilch Erli (2436)",
-          "current_value": 0.646,
-          "low_flow_threshold": 0.106,
+          "current_value": 0.193,
+          "low_flow_threshold": 0.108,
           "min_value": 0.021
         },
         {
           "station_id": "2481",
           "station_name": "Buochs, Flugplatz (2481)",
-          "current_value": 5.9082857142857135,
-          "low_flow_threshold": 4.148,
-          "min_value": 1.82
+          "current_value": 3.887,
+          "low_flow_threshold": 3.908,
+          "min_value": 1.676
         },
         {
           "station_id": "2634",
           "station_name": "Emmen (2634)",
-          "current_value": 27.30071428571429,
-          "low_flow_threshold": 4.865,
+          "current_value": 8.121,
+          "low_flow_threshold": 4.906,
           "min_value": 1.703
         }
       ]
@@ -94,7 +94,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -107,8 +107,8 @@
   "cdi_min_dry": null,
   "cdi_max_dry": null,
   "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 173.1,
-  "mean_precip_sum_3m": 316.2,
+  "mean_precip_sum_1m": 173.0,
+  "mean_precip_sum_3m": 316.1,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
@@ -117,8 +117,8 @@
   "max_vhi_index": 1,
   "discharge": {
     "n_total": 4,
-    "n_low": 0,
+    "n_low": 1,
     "n_very_low": 0,
-    "pct_low": 0
+    "pct_low": 25
   }
 }

@@ -2,17 +2,17 @@
   "canton_id": 23,
   "canton_name_de": "Valais",
   "canton_name_fr": "Valais",
-  "data_timestamp": "2026-11-30T00:00:00",
+  "data_timestamp": "2026-12-01T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 57,
       "region_name_de": "Chablais",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.78,
-      "soil_moisture_pct": 97.5,
+      "soil_moisture_pct": 97.3,
       "vhi": null,
       "cdi_trend": 0,
       "spi_3m_delta": -0.10999999999999999,
@@ -20,7 +20,7 @@
       "pct_critical": 0.1346153846153846,
       "spi_3m_percentile": 81,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,15 +53,15 @@
         {
           "station_id": "2203",
           "station_name": "Aigle (2203)",
-          "current_value": 4.848857142857143,
-          "low_flow_threshold": 2.055,
+          "current_value": 2.792,
+          "low_flow_threshold": 2.105,
           "min_value": 1.041
         },
         {
           "station_id": "2486",
           "station_name": "Vevey, Copet (2486)",
-          "current_value": 4.141857142857143,
-          "low_flow_threshold": 0.671,
+          "current_value": 1.066,
+          "low_flow_threshold": 0.676,
           "min_value": 0.257
         }
       ]
@@ -69,11 +69,11 @@
     {
       "region_id": 58,
       "region_name_de": "Walliser Südalpen",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.39,
-      "soil_moisture_pct": 94.5,
+      "soil_moisture_pct": 94.3,
       "vhi": null,
       "cdi_trend": 1,
       "spi_3m_delta": -0.12,
@@ -81,7 +81,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -90,7 +90,7 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 197.4,
+      "precip_sum_1m": 197.5,
       "precip_sum_3m": 290.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 3,
@@ -114,8 +114,8 @@
         {
           "station_id": "2053",
           "station_name": "Martigny, Pont de Rossettan (2053)",
-          "current_value": 6.005428571428571,
-          "low_flow_threshold": 5.053,
+          "current_value": 5.729,
+          "low_flow_threshold": 4.972,
           "min_value": 3.179
         }
       ]
@@ -123,11 +123,11 @@
     {
       "region_id": 59,
       "region_name_de": "nördliches Wallis",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.33,
-      "soil_moisture_pct": 96.9,
+      "soil_moisture_pct": 96.7,
       "vhi": null,
       "cdi_trend": 0,
       "spi_3m_delta": -0.07999999999999996,
@@ -135,7 +135,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -144,8 +144,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 229.6,
-      "precip_sum_3m": 338.5,
+      "precip_sum_1m": 229.8,
+      "precip_sum_3m": 338.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -168,8 +168,8 @@
         {
           "station_id": "2630",
           "station_name": "Sion (2630)",
-          "current_value": 0.34385714285714286,
-          "low_flow_threshold": 0.113,
+          "current_value": 0.204,
+          "low_flow_threshold": 0.118,
           "min_value": 0.051
         }
       ]
@@ -177,11 +177,11 @@
     {
       "region_id": 60,
       "region_name_de": "Vispertäler",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.8,
-      "soil_moisture_pct": 91.1,
+      "soil_moisture_pct": 90.9,
       "vhi": null,
       "cdi_trend": 0,
       "spi_3m_delta": -0.08000000000000007,
@@ -189,7 +189,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 20,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -198,8 +198,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 103.2,
-      "precip_sum_3m": 191.6,
+      "precip_sum_1m": 103.5,
+      "precip_sum_3m": 191.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 4,
       "hydro_index": 1,
@@ -222,8 +222,8 @@
         {
           "station_id": "2351",
           "station_name": "Visp (2351)",
-          "current_value": 11.297285714285715,
-          "low_flow_threshold": 9.009,
+          "current_value": 14.567,
+          "low_flow_threshold": 9.277,
           "min_value": 4.502
         }
       ]
@@ -231,11 +231,11 @@
     {
       "region_id": 61,
       "region_name_de": "Goms",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
-      "cdi": 3,
+      "cdi": 4,
       "spi_3m": -1.08,
-      "soil_moisture_pct": 94.5,
+      "soil_moisture_pct": 94.3,
       "vhi": null,
       "cdi_trend": 1,
       "spi_3m_delta": 0.07999999999999985,
@@ -243,7 +243,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 13,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -252,17 +252,17 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 145.2,
+      "precip_sum_1m": 145.3,
       "precip_sum_3m": 260.9,
       "precip_1m_index": 1,
-      "soil_moisture_index": 3,
+      "soil_moisture_index": 4,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 4,
+      "cdi_forecast_week2": 5,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 4,
+      "soil_moisture_index_forecast": 5,
       "precip_deficit_delta": 0,
       "soil_moisture_deficit_delta": 1,
       "vhi_index": 1,
@@ -276,9 +276,9 @@
         {
           "station_id": "2346",
           "station_name": "Brig (2346)",
-          "current_value": 10.325857142857144,
-          "low_flow_threshold": 9.824,
-          "min_value": 7.119
+          "current_value": 9.602,
+          "low_flow_threshold": 9.175,
+          "min_value": 6.583
         }
       ]
     }
@@ -291,14 +291,14 @@
   },
   "n_regions_by_soil_moisture_index": {
     "1": 2,
-    "3": 2,
-    "4": 1
+    "3": 1,
+    "4": 2
   },
   "n_regions_by_hydro_index": {
     "1": 5
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -309,10 +309,10 @@
   },
   "n_regions_dry": 3,
   "cdi_min_dry": 2,
-  "cdi_max_dry": 3,
+  "cdi_max_dry": 4,
   "cdi_situation_delta": 5,
-  "mean_precip_sum_1m": 188.6,
-  "mean_precip_sum_3m": 300.1,
+  "mean_precip_sum_1m": 188.7,
+  "mean_precip_sum_3m": 300.2,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

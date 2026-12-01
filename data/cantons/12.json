@@ -2,25 +2,25 @@
   "canton_id": 12,
   "canton_name_de": "Basel-Stadt",
   "canton_name_fr": "Bâle-Ville",
-  "data_timestamp": "2026-11-30T00:00:00",
+  "data_timestamp": "2026-12-01T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-11-30T00:00:00",
+      "data_timestamp": "2026-12-01T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.06,
-      "soil_moisture_pct": 94.3,
+      "spi_3m": 0.07,
+      "soil_moisture_pct": 94.4,
       "vhi": null,
       "cdi_trend": 0,
-      "spi_3m_delta": -0.03,
+      "spi_3m_delta": -0.01999999999999999,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 52,
+      "spi_3m_percentile": 53,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 139.2,
-      "precip_sum_3m": 255.2,
+      "precip_sum_1m": 140.0,
+      "precip_sum_3m": 256.0,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,22 +53,22 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 37.19014285714285,
-          "low_flow_threshold": 6.34,
+          "current_value": 12.155,
+          "low_flow_threshold": 6.999,
           "min_value": 2.008
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 6.512142857142856,
-          "low_flow_threshold": 1.139,
+          "current_value": 2.004,
+          "low_flow_threshold": 1.25,
           "min_value": 0.193
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 7.602285714285714,
-          "low_flow_threshold": 1.183,
+          "current_value": 2.011,
+          "low_flow_threshold": 1.328,
           "min_value": 0.269
         }
       ]
@@ -87,7 +87,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -100,8 +100,8 @@
   "cdi_min_dry": null,
   "cdi_max_dry": null,
   "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 139.2,
-  "mean_precip_sum_3m": 255.2,
+  "mean_precip_sum_1m": 140.0,
+  "mean_precip_sum_3m": 256.0,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
