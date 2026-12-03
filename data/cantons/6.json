@@ -13,7 +13,7 @@
       "cdi": 1,
       "spi_3m": -0.16,
       "soil_moisture_pct": 98.9,
-      "vhi": null,
+      "vhi": 44.0,
       "cdi_trend": 0,
       "spi_3m_delta": 0.30999999999999994,
       "vhi_delta": 0.0,
