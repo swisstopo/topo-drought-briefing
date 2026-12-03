@@ -20,7 +20,7 @@
       "pct_critical": 0.038461538461538464,
       "spi_3m_percentile": 53,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -88,7 +88,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 38,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -142,7 +142,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 41,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -203,7 +203,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 38,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -271,7 +271,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 45,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -341,7 +341,7 @@
     "2": 1
   },
   "quality": {
-    "data_age_days": 0,
+    "data_age_days": 1,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
