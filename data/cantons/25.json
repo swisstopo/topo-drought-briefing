@@ -2,25 +2,25 @@
   "canton_id": 25,
   "canton_name_de": "Genève",
   "canton_name_fr": "Genève",
-  "data_timestamp": "2026-12-02T00:00:00",
+  "data_timestamp": "2026-12-03T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 56,
       "region_name_de": "Genferseebecken",
-      "data_timestamp": "2026-12-02T00:00:00",
+      "data_timestamp": "2026-12-03T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.34,
+      "spi_3m": 0.39,
       "soil_moisture_pct": 80.7,
       "vhi": 62.0,
       "cdi_trend": 0,
       "spi_3m_delta": -0.019999999999999962,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 65,
+      "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,15 +29,15 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 170.1,
-      "precip_sum_3m": 286.7,
+      "precip_sum_1m": 174.7,
+      "precip_sum_3m": 291.3,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 1,
+      "cdi_forecast_week2": 2,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 3,
       "precip_deficit_delta": 0,
@@ -53,7 +53,7 @@
         {
           "station_id": "2432",
           "station_name": "Ecublens, Les Bois (2432)",
-          "current_value": 3.129,
+          "current_value": 2.9456666666666664,
           "low_flow_threshold": 1.556,
           "min_value": 0.365
         }
@@ -73,7 +73,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -85,9 +85,9 @@
   "n_regions_dry": 0,
   "cdi_min_dry": null,
   "cdi_max_dry": null,
-  "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 170.1,
-  "mean_precip_sum_3m": 286.7,
+  "cdi_situation_delta": 1,
+  "mean_precip_sum_1m": 174.7,
+  "mean_precip_sum_3m": 291.3,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

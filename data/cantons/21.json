@@ -2,13 +2,13 @@
   "canton_id": 21,
   "canton_name_de": "Ticino",
   "canton_name_fr": "Tessin",
-  "data_timestamp": "2026-12-02T00:00:00",
+  "data_timestamp": "2026-12-03T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 62,
       "region_name_de": "Westliches Tessin",
-      "data_timestamp": "2026-12-02T00:00:00",
+      "data_timestamp": "2026-12-03T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -1.0,
@@ -20,17 +20,15 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 14,
       "quality": {
-        "data_age_days": 1,
-        "coverage_pct": 0.9,
-        "missing_columns": [
-          "vhi"
-        ],
+        "data_age_days": 0,
+        "coverage_pct": 1.0,
+        "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "warning"
+        "overall": "ok"
       },
       "precip_sum_1m": 65.5,
-      "precip_sum_3m": 269.3,
+      "precip_sum_3m": 269.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 2,
@@ -38,9 +36,9 @@
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
       "cdi_forecast_week2": 2,
-      "precip_1m_index_forecast": 1,
+      "precip_1m_index_forecast": 2,
       "soil_moisture_index_forecast": 1,
-      "precip_deficit_delta": 0,
+      "precip_deficit_delta": 1,
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
@@ -53,14 +51,14 @@
         {
           "station_id": "2244",
           "station_name": "Klusmatten (2244)",
-          "current_value": 0.1915,
+          "current_value": 0.18766666666666665,
           "low_flow_threshold": 0.219,
           "min_value": 0.144
         },
         {
           "station_id": "2605",
           "station_name": "Lavertezzo, Campiòi (2605)",
-          "current_value": 2.16,
+          "current_value": 2.1229999999999998,
           "low_flow_threshold": 2.432,
           "min_value": 1.07
         }
@@ -69,19 +67,19 @@
     {
       "region_id": 63,
       "region_name_de": "Nordtessin",
-      "data_timestamp": "2026-12-02T00:00:00",
+      "data_timestamp": "2026-12-03T00:00:00",
       "source": "api",
       "cdi": 4,
-      "spi_3m": -1.08,
+      "spi_3m": -1.07,
       "soil_moisture_pct": 93.9,
       "vhi": 57.0,
       "cdi_trend": 0,
-      "spi_3m_delta": -0.030000000000000027,
+      "spi_3m_delta": -0.020000000000000018,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 14,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -90,8 +88,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 67.1,
-      "precip_sum_3m": 234.9,
+      "precip_sum_1m": 67.9,
+      "precip_sum_3m": 235.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 4,
@@ -99,9 +97,9 @@
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
       "cdi_forecast_week2": 3,
-      "precip_1m_index_forecast": 1,
+      "precip_1m_index_forecast": 2,
       "soil_moisture_index_forecast": 1,
-      "precip_deficit_delta": 0,
+      "precip_deficit_delta": 1,
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
@@ -114,7 +112,7 @@
         {
           "station_id": "2494",
           "station_name": "Pollegio, Campagna (2494)",
-          "current_value": 9.618500000000001,
+          "current_value": 9.081999999999999,
           "low_flow_threshold": 12.158,
           "min_value": 7.19
         }
@@ -123,7 +121,7 @@
     {
       "region_id": 64,
       "region_name_de": "Östliches Tessin",
-      "data_timestamp": "2026-12-02T00:00:00",
+      "data_timestamp": "2026-12-03T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -1.02,
@@ -135,17 +133,15 @@
       "pct_critical": 0.0,
       "spi_3m_percentile": 15,
       "quality": {
-        "data_age_days": 1,
-        "coverage_pct": 0.9,
-        "missing_columns": [
-          "vhi"
-        ],
+        "data_age_days": 0,
+        "coverage_pct": 1.0,
+        "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "warning"
+        "overall": "ok"
       },
-      "precip_sum_1m": 50.2,
-      "precip_sum_3m": 247.3,
+      "precip_sum_1m": 50.3,
+      "precip_sum_3m": 247.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 2,
@@ -153,9 +149,9 @@
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
       "cdi_forecast_week2": 2,
-      "precip_1m_index_forecast": 1,
+      "precip_1m_index_forecast": 2,
       "soil_moisture_index_forecast": 1,
-      "precip_deficit_delta": 0,
+      "precip_deficit_delta": 1,
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
@@ -168,7 +164,7 @@
         {
           "station_id": "2420",
           "station_name": "Lumino, Sassello (2420)",
-          "current_value": 5.381,
+          "current_value": 5.152333333333332,
           "low_flow_threshold": 7.185,
           "min_value": 3.168
         }
@@ -177,29 +173,27 @@
     {
       "region_id": 65,
       "region_name_de": "Sottoceneri",
-      "data_timestamp": "2026-12-02T00:00:00",
+      "data_timestamp": "2026-12-03T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": -0.82,
       "soil_moisture_pct": 97.1,
       "vhi": 49.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.14,
+      "spi_3m_delta": 0.13,
       "vhi_delta": 0.0,
       "pct_critical": 0.0,
       "spi_3m_percentile": 20,
       "quality": {
-        "data_age_days": 1,
-        "coverage_pct": 0.9,
-        "missing_columns": [
-          "vhi"
-        ],
+        "data_age_days": 0,
+        "coverage_pct": 1.0,
+        "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "warning"
+        "overall": "ok"
       },
-      "precip_sum_1m": 73.6,
-      "precip_sum_3m": 304.1,
+      "precip_sum_1m": 73.9,
+      "precip_sum_3m": 304.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -222,21 +216,21 @@
         {
           "station_id": "2321",
           "station_name": "Pregassona (2321)",
-          "current_value": 1.0385,
+          "current_value": 1.0256666666666667,
           "low_flow_threshold": 0.964,
           "min_value": 0.553
         },
         {
           "station_id": "2349",
           "station_name": "Chiasso, Ponte di Polenta (2349)",
-          "current_value": 0.26149999999999995,
+          "current_value": 0.24100000000000002,
           "low_flow_threshold": 0.172,
           "min_value": 0.043
         },
         {
           "station_id": "2461",
           "station_name": "Magliaso, Ponte (2461)",
-          "current_value": 0.33799999999999997,
+          "current_value": 0.33066666666666666,
           "low_flow_threshold": 0.431,
           "min_value": 0.183
         }
@@ -258,8 +252,8 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
-    "coverage_pct": 0.9,
+    "data_age_days": 0,
+    "coverage_pct": 0.975,
     "missing_columns": [
       "vhi"
     ],
@@ -271,8 +265,8 @@
   "cdi_min_dry": 2,
   "cdi_max_dry": 4,
   "cdi_situation_delta": -1,
-  "mean_precip_sum_1m": 64.1,
-  "mean_precip_sum_3m": 263.9,
+  "mean_precip_sum_1m": 64.4,
+  "mean_precip_sum_3m": 264.2,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
