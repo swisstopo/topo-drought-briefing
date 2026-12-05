@@ -2,13 +2,13 @@
   "canton_id": 23,
   "canton_name_de": "Valais",
   "canton_name_fr": "Valais",
-  "data_timestamp": "2026-12-04T00:00:00",
+  "data_timestamp": "2026-12-05T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 57,
       "region_name_de": "Chablais",
-      "data_timestamp": "2026-12-04T00:00:00",
+      "data_timestamp": "2026-12-05T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.82,
@@ -20,7 +20,7 @@
       "pct_critical": 0.1346153846153846,
       "spi_3m_percentile": 82,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,14 +53,14 @@
         {
           "station_id": "2203",
           "station_name": "Aigle (2203)",
-          "current_value": 3.0605,
+          "current_value": 3.0542000000000002,
           "low_flow_threshold": 2.105,
           "min_value": 1.041
         },
         {
           "station_id": "2486",
           "station_name": "Vevey, Copet (2486)",
-          "current_value": 0.907,
+          "current_value": 0.8704000000000001,
           "low_flow_threshold": 0.676,
           "min_value": 0.257
         }
@@ -69,7 +69,7 @@
     {
       "region_id": 58,
       "region_name_de": "Walliser Südalpen",
-      "data_timestamp": "2026-12-04T00:00:00",
+      "data_timestamp": "2026-12-05T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.4,
@@ -81,7 +81,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -114,7 +114,7 @@
         {
           "station_id": "2053",
           "station_name": "Martigny, Pont de Rossettan (2053)",
-          "current_value": 5.671250000000001,
+          "current_value": 5.660200000000001,
           "low_flow_threshold": 4.972,
           "min_value": 3.179
         }
@@ -123,7 +123,7 @@
     {
       "region_id": 59,
       "region_name_de": "nördliches Wallis",
-      "data_timestamp": "2026-12-04T00:00:00",
+      "data_timestamp": "2026-12-05T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.34,
@@ -135,7 +135,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -154,9 +154,9 @@
       "warnlevel_info_fr": "Aucun ou faible danger",
       "cdi_forecast_week2": 2,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 2,
+      "soil_moisture_index_forecast": 3,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 1,
+      "soil_moisture_deficit_delta": 2,
       "vhi_index": 1,
       "discharge": {
         "n_total": 1,
@@ -168,7 +168,7 @@
         {
           "station_id": "2630",
           "station_name": "Sion (2630)",
-          "current_value": 0.2015,
+          "current_value": 0.2002,
           "low_flow_threshold": 0.118,
           "min_value": 0.051
         }
@@ -177,7 +177,7 @@
     {
       "region_id": 60,
       "region_name_de": "Vispertäler",
-      "data_timestamp": "2026-12-04T00:00:00",
+      "data_timestamp": "2026-12-05T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.79,
@@ -189,7 +189,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 20,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -222,7 +222,7 @@
         {
           "station_id": "2351",
           "station_name": "Visp (2351)",
-          "current_value": 14.0875,
+          "current_value": 14.707400000000002,
           "low_flow_threshold": 9.277,
           "min_value": 4.502
         }
@@ -231,7 +231,7 @@
     {
       "region_id": 61,
       "region_name_de": "Goms",
-      "data_timestamp": "2026-12-04T00:00:00",
+      "data_timestamp": "2026-12-05T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": -1.06,
@@ -243,7 +243,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 13,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -276,7 +276,7 @@
         {
           "station_id": "2346",
           "station_name": "Brig (2346)",
-          "current_value": 8.7395,
+          "current_value": 8.9364,
           "low_flow_threshold": 9.175,
           "min_value": 6.583
         }
@@ -298,7 +298,7 @@
     "1": 5
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
