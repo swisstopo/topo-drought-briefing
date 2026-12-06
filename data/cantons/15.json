@@ -2,13 +2,13 @@
   "canton_id": 15,
   "canton_name_de": "Appenzell Ausserrhoden",
   "canton_name_fr": "Appenzell Rhodes-Extérieures",
-  "data_timestamp": "2026-12-05T00:00:00",
+  "data_timestamp": "2026-12-06T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-05T00:00:00",
+      "data_timestamp": "2026-12-06T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.45,
@@ -20,7 +20,7 @@
       "pct_critical": 0.25,
       "spi_3m_percentile": 33,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -37,7 +37,7 @@
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
@@ -53,7 +53,7 @@
         {
           "station_id": "2181",
           "station_name": "Halden (2181)",
-          "current_value": 15.921600000000002,
+          "current_value": 15.129833333333332,
           "low_flow_threshold": 11.272,
           "min_value": 4.036
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 51,
       "region_name_de": "Rheintal",
-      "data_timestamp": "2026-12-05T00:00:00",
+      "data_timestamp": "2026-12-06T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.61,
@@ -74,7 +74,7 @@
       "pct_critical": 0.23076923076923078,
       "spi_3m_percentile": 27,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -107,21 +107,21 @@
         {
           "station_id": "2139",
           "station_name": "St. Margrethen (2139)",
-          "current_value": 5.2798,
+          "current_value": 5.2305,
           "low_flow_threshold": 6.265,
           "min_value": 4.034
         },
         {
           "station_id": "2187",
           "station_name": "Salez (2187)",
-          "current_value": 3.9018,
+          "current_value": 3.8915,
           "low_flow_threshold": 4.201,
           "min_value": 2.89
         },
         {
           "station_id": "2410",
           "station_name": "Ruggell (2410)",
-          "current_value": 2.7296,
+          "current_value": 2.7498333333333336,
           "low_flow_threshold": 2.93,
           "min_value": 2.245
         }
@@ -142,7 +142,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -154,7 +154,7 @@
   "n_regions_dry": 2,
   "cdi_min_dry": 2,
   "cdi_max_dry": 3,
-  "cdi_situation_delta": -1,
+  "cdi_situation_delta": -2,
   "mean_precip_sum_1m": 140.9,
   "mean_precip_sum_3m": 274.9,
   "precip_index_min": 1,
