@@ -2,32 +2,32 @@
   "canton_id": 21,
   "canton_name_de": "Ticino",
   "canton_name_fr": "Tessin",
-  "data_timestamp": "2026-12-06T00:00:00",
+  "data_timestamp": "2026-12-07T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 62,
       "region_name_de": "Westliches Tessin",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
       "cdi": 2,
-      "spi_3m": -1.0,
-      "soil_moisture_pct": 93.4,
+      "spi_3m": -0.95,
+      "soil_moisture_pct": 87.3,
       "vhi": 46.0,
       "cdi_trend": 0,
       "spi_3m_delta": 0.050000000000000044,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
-      "spi_3m_percentile": 14,
+      "spi_3m_percentile": 15,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
         "overall": "ok"
       },
-      "precip_sum_1m": 65.5,
+      "precip_sum_1m": 56.3,
       "precip_sum_3m": 269.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
@@ -51,14 +51,14 @@
         {
           "station_id": "2244",
           "station_name": "Klusmatten (2244)",
-          "current_value": 0.19183333333333333,
+          "current_value": 0.19114285714285714,
           "low_flow_threshold": 0.219,
           "min_value": 0.144
         },
         {
           "station_id": "2605",
           "station_name": "Lavertezzo, Campiòi (2605)",
-          "current_value": 2.0338333333333334,
+          "current_value": 2.0061428571428572,
           "low_flow_threshold": 2.432,
           "min_value": 1.07
         }
@@ -67,28 +67,26 @@
     {
       "region_id": 63,
       "region_name_de": "Nordtessin",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
-      "cdi": 4,
-      "spi_3m": -1.07,
-      "soil_moisture_pct": 93.9,
+      "cdi": 3,
+      "spi_3m": -1.04,
+      "soil_moisture_pct": 90.7,
       "vhi": 47.0,
-      "cdi_trend": 0,
-      "spi_3m_delta": -0.020000000000000018,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.030000000000000027,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 14,
       "quality": {
-        "data_age_days": 1,
-        "coverage_pct": 0.9,
-        "missing_columns": [
-          "vhi"
-        ],
+        "data_age_days": 0,
+        "coverage_pct": 1.0,
+        "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "warning"
+        "overall": "ok"
       },
-      "precip_sum_1m": 67.9,
+      "precip_sum_1m": 61.9,
       "precip_sum_3m": 235.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
@@ -112,7 +110,7 @@
         {
           "station_id": "2494",
           "station_name": "Pollegio, Campagna (2494)",
-          "current_value": 9.9005,
+          "current_value": 9.382,
           "low_flow_threshold": 12.158,
           "min_value": 7.19
         }
@@ -121,27 +119,27 @@
     {
       "region_id": 64,
       "region_name_de": "Östliches Tessin",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
       "cdi": 2,
-      "spi_3m": -1.02,
-      "soil_moisture_pct": 91.8,
+      "spi_3m": -0.92,
+      "soil_moisture_pct": 84.4,
       "vhi": 57.0,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.07000000000000006,
+      "spi_3m_delta": 0.09999999999999998,
       "vhi_delta": 0.0,
       "pct_critical": 0.0,
-      "spi_3m_percentile": 15,
+      "spi_3m_percentile": 17,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
         "overall": "ok"
       },
-      "precip_sum_1m": 50.3,
-      "precip_sum_3m": 247.4,
+      "precip_sum_1m": 45.8,
+      "precip_sum_3m": 247.5,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 2,
@@ -164,7 +162,7 @@
         {
           "station_id": "2420",
           "station_name": "Lumino, Sassello (2420)",
-          "current_value": 6.996666666666666,
+          "current_value": 6.494999999999999,
           "low_flow_threshold": 7.185,
           "min_value": 3.168
         }
@@ -173,27 +171,27 @@
     {
       "region_id": 65,
       "region_name_de": "Sottoceneri",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": -0.82,
-      "soil_moisture_pct": 97.1,
+      "spi_3m": -0.75,
+      "soil_moisture_pct": 88.6,
       "vhi": 63.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.13,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.06999999999999995,
       "vhi_delta": 0.0,
       "pct_critical": 0.0,
-      "spi_3m_percentile": 20,
+      "spi_3m_percentile": 22,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
         "overall": "ok"
       },
-      "precip_sum_1m": 73.9,
-      "precip_sum_3m": 304.4,
+      "precip_sum_1m": 65.0,
+      "precip_sum_3m": 304.3,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -216,21 +214,21 @@
         {
           "station_id": "2321",
           "station_name": "Pregassona (2321)",
-          "current_value": 0.9841666666666665,
+          "current_value": 0.9795714285714284,
           "low_flow_threshold": 0.964,
           "min_value": 0.553
         },
         {
           "station_id": "2349",
           "station_name": "Chiasso, Ponte di Polenta (2349)",
-          "current_value": 0.1955,
+          "current_value": 0.18371428571428572,
           "low_flow_threshold": 0.172,
           "min_value": 0.043
         },
         {
           "station_id": "2461",
           "station_name": "Magliaso, Ponte (2461)",
-          "current_value": 0.31866666666666665,
+          "current_value": 0.3152857142857143,
           "low_flow_threshold": 0.431,
           "min_value": 0.183
         }
@@ -252,20 +250,18 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
-    "coverage_pct": 0.975,
-    "missing_columns": [
-      "vhi"
-    ],
+    "data_age_days": 0,
+    "coverage_pct": 1.0,
+    "missing_columns": [],
     "outlier_flags": [],
     "is_stale": false,
-    "overall": "warning"
+    "overall": "ok"
   },
   "n_regions_dry": 3,
   "cdi_min_dry": 2,
-  "cdi_max_dry": 4,
-  "cdi_situation_delta": -3,
-  "mean_precip_sum_1m": 64.4,
+  "cdi_max_dry": 3,
+  "cdi_situation_delta": -2,
+  "mean_precip_sum_1m": 57.2,
   "mean_precip_sum_3m": 264.2,
   "precip_index_min": 1,
   "precip_index_max": 1,

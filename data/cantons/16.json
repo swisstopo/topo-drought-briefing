@@ -2,25 +2,25 @@
   "canton_id": 16,
   "canton_name_de": "Appenzell Innerrhoden",
   "canton_name_fr": "Appenzell Rhodes-Intérieures",
-  "data_timestamp": "2026-12-06T00:00:00",
+  "data_timestamp": "2026-12-07T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
       "cdi": 2,
-      "spi_3m": -0.45,
-      "soil_moisture_pct": 94.7,
+      "spi_3m": -0.32,
+      "soil_moisture_pct": 93.6,
       "vhi": 62.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": 0.07,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.13,
       "vhi_delta": 0.0,
       "pct_critical": 0.25,
-      "spi_3m_percentile": 33,
+      "spi_3m_percentile": 38,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 153.7,
-      "precip_sum_3m": 296.8,
+      "precip_sum_1m": 153.2,
+      "precip_sum_3m": 296.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 2,
       "hydro_index": 1,
@@ -53,7 +53,7 @@
         {
           "station_id": "2181",
           "station_name": "Halden (2181)",
-          "current_value": 15.129833333333332,
+          "current_value": 14.423857142857143,
           "low_flow_threshold": 11.272,
           "min_value": 4.036
         }
@@ -62,19 +62,19 @@
     {
       "region_id": 51,
       "region_name_de": "Rheintal",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
       "cdi": 3,
-      "spi_3m": -0.61,
-      "soil_moisture_pct": 95.8,
+      "spi_3m": -0.45,
+      "soil_moisture_pct": 95.6,
       "vhi": 56.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": 0.13,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.15999999999999998,
       "vhi_delta": 0.0,
       "pct_critical": 0.23076923076923078,
-      "spi_3m_percentile": 27,
+      "spi_3m_percentile": 32,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -84,14 +84,14 @@
         "overall": "warning"
       },
       "precip_sum_1m": 128.1,
-      "precip_sum_3m": 253.0,
+      "precip_sum_3m": 253.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 3,
-      "hydro_index": 1,
+      "hydro_index": 2,
       "warnlevel": 2,
       "warnlevel_info_de": "Mässige Gefahr",
       "warnlevel_info_fr": "Danger limité",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
@@ -107,21 +107,21 @@
         {
           "station_id": "2139",
           "station_name": "St. Margrethen (2139)",
-          "current_value": 5.2305,
+          "current_value": 5.158857142857142,
           "low_flow_threshold": 6.265,
           "min_value": 4.034
         },
         {
           "station_id": "2187",
           "station_name": "Salez (2187)",
-          "current_value": 3.8915,
+          "current_value": 3.8589999999999995,
           "low_flow_threshold": 4.201,
           "min_value": 2.89
         },
         {
           "station_id": "2410",
           "station_name": "Ruggell (2410)",
-          "current_value": 2.7498333333333336,
+          "current_value": 2.7157142857142857,
           "low_flow_threshold": 2.93,
           "min_value": 2.245
         }
@@ -139,10 +139,11 @@
     "3": 1
   },
   "n_regions_by_hydro_index": {
-    "1": 2
+    "1": 1,
+    "2": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -154,9 +155,9 @@
   "n_regions_dry": 2,
   "cdi_min_dry": 2,
   "cdi_max_dry": 3,
-  "cdi_situation_delta": -2,
-  "mean_precip_sum_1m": 140.9,
-  "mean_precip_sum_3m": 274.9,
+  "cdi_situation_delta": -3,
+  "mean_precip_sum_1m": 140.6,
+  "mean_precip_sum_3m": 274.8,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

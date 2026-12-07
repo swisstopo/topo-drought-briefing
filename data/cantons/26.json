@@ -2,25 +2,25 @@
   "canton_id": 26,
   "canton_name_de": "Jura",
   "canton_name_fr": "Jura",
-  "data_timestamp": "2026-12-06T00:00:00",
+  "data_timestamp": "2026-12-07T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.1,
-      "soil_moisture_pct": 94.4,
+      "cdi": 2,
+      "spi_3m": 0.07,
+      "soil_moisture_pct": 91.3,
       "vhi": 64.0,
-      "cdi_trend": 0,
-      "spi_3m_delta": -0.01999999999999999,
+      "cdi_trend": 1,
+      "spi_3m_delta": -0.03,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 54,
+      "spi_3m_percentile": 53,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,10 +29,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 142.5,
-      "precip_sum_3m": 258.5,
+      "precip_sum_1m": 141.4,
+      "precip_sum_3m": 256.5,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 2,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -41,7 +41,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
@@ -53,21 +53,21 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 9.255666666666665,
+          "current_value": 8.902,
           "low_flow_threshold": 6.999,
           "min_value": 2.008
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 1.4811666666666667,
+          "current_value": 1.409,
           "low_flow_threshold": 1.25,
           "min_value": 0.193
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 1.4241666666666666,
+          "current_value": 1.3607142857142858,
           "low_flow_threshold": 1.328,
           "min_value": 0.269
         }
@@ -76,19 +76,19 @@
     {
       "region_id": 53,
       "region_name_de": "Freiberge",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.07,
-      "soil_moisture_pct": 90.4,
+      "cdi": 2,
+      "spi_3m": 0.0,
+      "soil_moisture_pct": 86.7,
       "vhi": 71.0,
-      "cdi_trend": 0,
-      "spi_3m_delta": 0.020000000000000004,
+      "cdi_trend": 1,
+      "spi_3m_delta": -0.07,
       "vhi_delta": 0.0,
       "pct_critical": 0.11538461538461539,
-      "spi_3m_percentile": 53,
+      "spi_3m_percentile": 49,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -97,19 +97,19 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 168.9,
-      "precip_sum_3m": 315.7,
+      "precip_sum_1m": 167.4,
+      "precip_sum_3m": 313.2,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 2,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 1,
       "discharge": {
         "n_total": 1,
@@ -121,7 +121,7 @@
         {
           "station_id": "2370",
           "station_name": "Le Noirmont, La Goule (2370)",
-          "current_value": 25.899,
+          "current_value": 23.29828571428572,
           "low_flow_threshold": 10.456,
           "min_value": 1.205
         }
@@ -135,13 +135,13 @@
     "1": 2
   },
   "n_regions_by_soil_moisture_index": {
-    "1": 2
+    "2": 2
   },
   "n_regions_by_hydro_index": {
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -150,16 +150,16 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 0,
-  "cdi_min_dry": null,
-  "cdi_max_dry": null,
-  "cdi_situation_delta": 2,
-  "mean_precip_sum_1m": 155.7,
-  "mean_precip_sum_3m": 287.1,
+  "n_regions_dry": 2,
+  "cdi_min_dry": 2,
+  "cdi_max_dry": 2,
+  "cdi_situation_delta": -1,
+  "mean_precip_sum_1m": 154.4,
+  "mean_precip_sum_3m": 284.9,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
-  "n_regions_with_soil_moisture_deficit": 0,
+  "n_regions_with_soil_moisture_deficit": 2,
   "n_regions_with_vhi_stress": 0,
   "max_vhi_index": 1,
   "discharge": {

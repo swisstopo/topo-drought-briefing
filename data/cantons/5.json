@@ -2,25 +2,25 @@
   "canton_id": 5,
   "canton_name_de": "Schwyz",
   "canton_name_fr": "Schwytz",
-  "data_timestamp": "2026-12-06T00:00:00",
+  "data_timestamp": "2026-12-07T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 43,
       "region_name_de": "Zürichseebecken",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": -0.5,
-      "soil_moisture_pct": 99.7,
+      "cdi": 2,
+      "spi_3m": -0.4,
+      "soil_moisture_pct": 99.6,
       "vhi": 61.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.24,
+      "cdi_trend": 1,
+      "spi_3m_delta": 0.09999999999999998,
       "vhi_delta": 0.0,
       "pct_critical": 0.23076923076923078,
-      "spi_3m_percentile": 30,
+      "spi_3m_percentile": 34,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,15 +29,15 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 143.6,
-      "precip_sum_3m": 268.5,
+      "precip_sum_1m": 141.7,
+      "precip_sum_3m": 268.0,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
-      "hydro_index": 1,
+      "hydro_index": 2,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
@@ -53,7 +53,7 @@
         {
           "station_id": "ZH582",
           "station_name": "Rüti (ZH582)",
-          "current_value": 0.884,
+          "current_value": 0.8507142857142858,
           "low_flow_threshold": 0.999,
           "min_value": 0.42
         }
@@ -62,19 +62,19 @@
     {
       "region_id": 44,
       "region_name_de": "östliche Zentralschweiz",
-      "data_timestamp": "2026-12-06T00:00:00",
+      "data_timestamp": "2026-12-07T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": -0.57,
-      "soil_moisture_pct": 99.3,
+      "spi_3m": -0.46,
+      "soil_moisture_pct": 99.0,
       "vhi": 63.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.30000000000000004,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.10999999999999993,
       "vhi_delta": 0.0,
       "pct_critical": 0.09615384615384616,
-      "spi_3m_percentile": 26,
+      "spi_3m_percentile": 30,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -83,7 +83,7 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 166.9,
+      "precip_sum_1m": 163.9,
       "precip_sum_3m": 330.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
@@ -107,28 +107,28 @@
         {
           "station_id": "2084",
           "station_name": "Ingenbohl (2084)",
-          "current_value": 7.746833333333334,
+          "current_value": 7.310285714285714,
           "low_flow_threshold": 4.794,
           "min_value": 1.322
         },
         {
           "station_id": "2300",
           "station_name": "Euthal, Rüti (2300)",
-          "current_value": 0.9768333333333333,
+          "current_value": 0.9612857142857143,
           "low_flow_threshold": 0.52,
           "min_value": 0.161
         },
         {
           "station_id": "2604",
           "station_name": "Biberbrugg (2604)",
-          "current_value": 0.4666666666666666,
+          "current_value": 0.44442857142857145,
           "low_flow_threshold": 0.295,
           "min_value": 0.084
         },
         {
           "station_id": "2609",
           "station_name": "Einsiedeln (2609)",
-          "current_value": 0.6268333333333334,
+          "current_value": 0.6084285714285714,
           "low_flow_threshold": 0.595,
           "min_value": 0.183
         }
@@ -145,10 +145,11 @@
     "1": 2
   },
   "n_regions_by_hydro_index": {
-    "1": 2
+    "2": 1,
+    "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -157,12 +158,12 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 0,
-  "cdi_min_dry": null,
-  "cdi_max_dry": null,
-  "cdi_situation_delta": 1,
-  "mean_precip_sum_1m": 155.2,
-  "mean_precip_sum_3m": 299.4,
+  "n_regions_dry": 1,
+  "cdi_min_dry": 2,
+  "cdi_max_dry": 2,
+  "cdi_situation_delta": -1,
+  "mean_precip_sum_1m": 152.8,
+  "mean_precip_sum_3m": 299.2,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
