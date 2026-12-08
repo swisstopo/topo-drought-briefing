@@ -2,17 +2,17 @@
   "canton_id": 19,
   "canton_name_de": "Aargau",
   "canton_name_fr": "Argovie",
-  "data_timestamp": "2026-12-07T00:00:00",
+  "data_timestamp": "2026-12-08T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.07,
-      "soil_moisture_pct": 91.3,
+      "soil_moisture_pct": 91.1,
       "vhi": 63.0,
       "cdi_trend": 1,
       "spi_3m_delta": -0.03,
@@ -20,7 +20,7 @@
       "pct_critical": 0.038461538461538464,
       "spi_3m_percentile": 53,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -45,38 +45,38 @@
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
-        "n_low": 0,
+        "n_low": 3,
         "n_very_low": 0,
-        "pct_low": 0
+        "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 8.902,
-          "low_flow_threshold": 6.999,
-          "min_value": 2.008
+          "current_value": 6.383,
+          "low_flow_threshold": 7.376,
+          "min_value": 2.368
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 1.409,
-          "low_flow_threshold": 1.25,
-          "min_value": 0.193
+          "current_value": 0.897,
+          "low_flow_threshold": 1.423,
+          "min_value": 0.289
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 1.3607142857142858,
-          "low_flow_threshold": 1.328,
-          "min_value": 0.269
+          "current_value": 0.906,
+          "low_flow_threshold": 1.447,
+          "min_value": 0.387
         }
       ]
     },
     {
       "region_id": 33,
       "region_name_de": "Unteres Emmental",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.26,
@@ -88,7 +88,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 39,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -121,8 +121,8 @@
         {
           "station_id": "2500",
           "station_name": "Ittigen (2500)",
-          "current_value": 0.5268571428571428,
-          "low_flow_threshold": 0.579,
+          "current_value": 0.551,
+          "low_flow_threshold": 0.591,
           "min_value": 0.388
         }
       ]
@@ -130,11 +130,11 @@
     {
       "region_id": 37,
       "region_name_de": "Oberaargau",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": -0.18,
-      "soil_moisture_pct": 95.7,
+      "soil_moisture_pct": 95.6,
       "vhi": null,
       "cdi_trend": 1,
       "spi_3m_delta": 0.020000000000000018,
@@ -142,7 +142,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 42,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -168,22 +168,22 @@
       "discharge": {
         "n_total": 2,
         "n_low": 2,
-        "n_very_low": 0,
+        "n_very_low": 2,
         "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2450",
           "station_name": "Zofingen (2450)",
-          "current_value": 1.941857142857143,
-          "low_flow_threshold": 2.902,
-          "min_value": 1.429
+          "current_value": 1.614,
+          "low_flow_threshold": 3.024,
+          "min_value": 1.434
         },
         {
           "station_id": "2471",
           "station_name": "Murgenthal, Walliswil (2471)",
-          "current_value": 1.534142857142857,
-          "low_flow_threshold": 1.991,
+          "current_value": 1.379,
+          "low_flow_threshold": 2.118,
           "min_value": 1.078
         }
       ]
@@ -191,7 +191,7 @@
     {
       "region_id": 39,
       "region_name_de": "Freiamt",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.15,
@@ -203,7 +203,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 42,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -229,29 +229,29 @@
       "discharge": {
         "n_total": 3,
         "n_low": 3,
-        "n_very_low": 1,
+        "n_very_low": 2,
         "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2416",
           "station_name": "Hitzkirch, Richensee (2416)",
-          "current_value": 0.2922857142857143,
-          "low_flow_threshold": 0.608,
-          "min_value": 0.145
+          "current_value": 0.26,
+          "low_flow_threshold": 0.661,
+          "min_value": 0.185
         },
         {
           "station_id": "2417",
           "station_name": "Oberkirch (2417)",
-          "current_value": 0.33885714285714286,
-          "low_flow_threshold": 0.493,
-          "min_value": 0.076
+          "current_value": 0.311,
+          "low_flow_threshold": 0.559,
+          "min_value": 0.085
         },
         {
           "station_id": "ZH572",
           "station_name": "Dietikon (ZH572)",
-          "current_value": 0.36514285714285716,
-          "low_flow_threshold": 0.449,
+          "current_value": 0.29,
+          "low_flow_threshold": 0.473,
           "min_value": 0.144
         }
       ]
@@ -259,11 +259,11 @@
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": 0.01,
-      "soil_moisture_pct": 88.2,
+      "soil_moisture_pct": 87.9,
       "vhi": 69.0,
       "cdi_trend": 1,
       "spi_3m_delta": 0.05,
@@ -271,7 +271,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 47,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -297,29 +297,29 @@
       "discharge": {
         "n_total": 3,
         "n_low": 3,
-        "n_very_low": 0,
+        "n_very_low": 1,
         "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 1.8671428571428572,
-          "low_flow_threshold": 2.752,
-          "min_value": 1.204
+          "current_value": 1.653,
+          "low_flow_threshold": 2.958,
+          "min_value": 1.222
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.14914285714285716,
-          "low_flow_threshold": 0.25,
-          "min_value": 0.096
+          "current_value": 0.125,
+          "low_flow_threshold": 0.277,
+          "min_value": 0.1
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 1.0085714285714285,
-          "low_flow_threshold": 1.605,
+          "current_value": 0.884,
+          "low_flow_threshold": 1.724,
           "min_value": 0.582
         }
       ]
@@ -342,7 +342,7 @@
     "3": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -365,8 +365,8 @@
   "max_vhi_index": 2,
   "discharge": {
     "n_total": 12,
-    "n_low": 9,
-    "n_very_low": 1,
-    "pct_low": 75
+    "n_low": 12,
+    "n_very_low": 5,
+    "pct_low": 100
   }
 }

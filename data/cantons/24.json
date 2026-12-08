@@ -2,17 +2,17 @@
   "canton_id": 24,
   "canton_name_de": "Neuchâtel",
   "canton_name_fr": "Neuchâtel",
-  "data_timestamp": "2026-12-07T00:00:00",
+  "data_timestamp": "2026-12-08T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 53,
       "region_name_de": "Freiberge",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.0,
-      "soil_moisture_pct": 86.7,
+      "soil_moisture_pct": 86.4,
       "vhi": 70.0,
       "cdi_trend": 1,
       "spi_3m_delta": -0.07,
@@ -20,7 +20,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 49,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,8 +53,8 @@
         {
           "station_id": "2370",
           "station_name": "Le Noirmont, La Goule (2370)",
-          "current_value": 23.29828571428572,
-          "low_flow_threshold": 10.456,
+          "current_value": 17.774,
+          "low_flow_threshold": 11.787,
           "min_value": 1.205
         }
       ]
@@ -62,11 +62,11 @@
     {
       "region_id": 54,
       "region_name_de": "westlicher Jura",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.28,
-      "soil_moisture_pct": 96.1,
+      "soil_moisture_pct": 95.9,
       "vhi": 60.0,
       "cdi_trend": 1,
       "spi_3m_delta": -0.06999999999999995,
@@ -74,7 +74,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 61,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -99,37 +99,37 @@
       "vhi_index": 1,
       "discharge": {
         "n_total": 4,
-        "n_low": 0,
+        "n_low": 1,
         "n_very_low": 0,
-        "pct_low": 0
+        "pct_low": 25
       },
       "hydro_stations": [
         {
           "station_id": "2378",
           "station_name": "Orbe, Le Chalet (2378)",
-          "current_value": 10.006857142857143,
-          "low_flow_threshold": 6.648,
+          "current_value": 9.157,
+          "low_flow_threshold": 6.84,
           "min_value": 1.834
         },
         {
           "station_id": "2458",
           "station_name": "Valangin (2458)",
-          "current_value": 0.306,
-          "low_flow_threshold": 0.268,
-          "min_value": 0.045
+          "current_value": 0.214,
+          "low_flow_threshold": 0.28,
+          "min_value": 0.062
         },
         {
           "station_id": "2480",
           "station_name": "Boudry (2480)",
-          "current_value": 6.503857142857143,
-          "low_flow_threshold": 3.992,
-          "min_value": 0.886
+          "current_value": 4.394,
+          "low_flow_threshold": 4.123,
+          "min_value": 1.225
         },
         {
           "station_id": "2493",
           "station_name": "Gland, Route Suisse (2493)",
-          "current_value": 3.104857142857143,
-          "low_flow_threshold": 0.682,
+          "current_value": 2.256,
+          "low_flow_threshold": 0.71,
           "min_value": 0.178
         }
       ]
@@ -148,7 +148,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -171,8 +171,8 @@
   "max_vhi_index": 1,
   "discharge": {
     "n_total": 5,
-    "n_low": 0,
+    "n_low": 1,
     "n_very_low": 0,
-    "pct_low": 0
+    "pct_low": 20
   }
 }

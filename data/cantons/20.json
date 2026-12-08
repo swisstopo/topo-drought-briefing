@@ -2,17 +2,17 @@
   "canton_id": 20,
   "canton_name_de": "Thurgau",
   "canton_name_fr": "Thurgovie",
-  "data_timestamp": "2026-12-07T00:00:00",
+  "data_timestamp": "2026-12-08T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-07T00:00:00",
+      "data_timestamp": "2026-12-08T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": 0.01,
-      "soil_moisture_pct": 88.2,
+      "soil_moisture_pct": 87.9,
       "vhi": 69.0,
       "cdi_trend": 1,
       "spi_3m_delta": 0.05,
@@ -20,7 +20,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 47,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -46,29 +46,29 @@
       "discharge": {
         "n_total": 3,
         "n_low": 3,
-        "n_very_low": 0,
+        "n_very_low": 1,
         "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 1.8671428571428572,
-          "low_flow_threshold": 2.752,
-          "min_value": 1.204
+          "current_value": 1.653,
+          "low_flow_threshold": 2.958,
+          "min_value": 1.222
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.14914285714285716,
-          "low_flow_threshold": 0.25,
-          "min_value": 0.096
+          "current_value": 0.125,
+          "low_flow_threshold": 0.277,
+          "min_value": 0.1
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 1.0085714285714285,
-          "low_flow_threshold": 1.605,
+          "current_value": 0.884,
+          "low_flow_threshold": 1.724,
           "min_value": 0.582
         }
       ]
@@ -87,7 +87,7 @@
     "3": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -111,7 +111,7 @@
   "discharge": {
     "n_total": 3,
     "n_low": 3,
-    "n_very_low": 0,
+    "n_very_low": 1,
     "pct_low": 100
   }
 }
