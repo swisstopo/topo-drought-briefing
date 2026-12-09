@@ -2,17 +2,17 @@
   "canton_id": 25,
   "canton_name_de": "Genève",
   "canton_name_fr": "Genève",
-  "data_timestamp": "2026-12-08T00:00:00",
+  "data_timestamp": "2026-12-09T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 56,
       "region_name_de": "Genferseebecken",
-      "data_timestamp": "2026-12-08T00:00:00",
+      "data_timestamp": "2026-12-09T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.36,
-      "soil_moisture_pct": 73.4,
+      "soil_moisture_pct": 73.2,
       "vhi": 39.0,
       "cdi_trend": 0,
       "spi_3m_delta": -0.030000000000000027,
@@ -20,7 +20,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 66,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -37,7 +37,7 @@
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
@@ -53,7 +53,7 @@
         {
           "station_id": "2432",
           "station_name": "Ecublens, Les Bois (2432)",
-          "current_value": 1.659,
+          "current_value": 1.6235,
           "low_flow_threshold": 1.585,
           "min_value": 0.365
         }
@@ -73,7 +73,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -85,7 +85,7 @@
   "n_regions_dry": 0,
   "cdi_min_dry": null,
   "cdi_max_dry": null,
-  "cdi_situation_delta": 1,
+  "cdi_situation_delta": 0,
   "mean_precip_sum_1m": 170.9,
   "mean_precip_sum_3m": 291.0,
   "precip_index_min": 1,
