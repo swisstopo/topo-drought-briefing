@@ -2,13 +2,13 @@
   "canton_id": 2,
   "canton_name_de": "Bern",
   "canton_name_fr": "Berne",
-  "data_timestamp": "2026-12-09T00:00:00",
+  "data_timestamp": "2026-12-10T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 33,
       "region_name_de": "Unteres Emmental",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.26,
@@ -20,7 +20,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 39,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,19 +29,19 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 136.4,
-      "precip_sum_3m": 227.5,
+      "precip_sum_1m": 136.3,
+      "precip_sum_3m": 227.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 2,
       "hydro_index": 2,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 2,
+      "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 2,
       "discharge": {
         "n_total": 1,
@@ -53,7 +53,7 @@
         {
           "station_id": "2500",
           "station_name": "Ittigen (2500)",
-          "current_value": 0.5485,
+          "current_value": 0.5476666666666666,
           "low_flow_threshold": 0.591,
           "min_value": 0.388
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 34,
       "region_name_de": "Berner Mittelland",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.16,
@@ -74,7 +74,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 45,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -83,7 +83,7 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 146.3,
+      "precip_sum_1m": 146.2,
       "precip_sum_3m": 244.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 2,
@@ -107,14 +107,14 @@
         {
           "station_id": "2159",
           "station_name": "Belp, Mülimatt (2159)",
-          "current_value": 0.9095,
+          "current_value": 0.898,
           "low_flow_threshold": 1.143,
           "min_value": 0.611
         },
         {
           "station_id": "2179",
           "station_name": "Thörishaus, Sensematt (2179)",
-          "current_value": 2.7005,
+          "current_value": 2.6643333333333334,
           "low_flow_threshold": 3.231,
           "min_value": 1.627
         }
@@ -123,7 +123,7 @@
     {
       "region_id": 35,
       "region_name_de": "Westliches Berner Oberland",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.27,
@@ -135,7 +135,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 66,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -168,14 +168,14 @@
         {
           "station_id": "2151",
           "station_name": "Oberwil (2151)",
-          "current_value": 4.3575,
+          "current_value": 4.25,
           "low_flow_threshold": 3.889,
           "min_value": 2.634
         },
         {
           "station_id": "2646",
           "station_name": "Emdthal (2646)",
-          "current_value": 7.507,
+          "current_value": 7.3486666666666665,
           "low_flow_threshold": 5.853,
           "min_value": 4.705
         }
@@ -184,7 +184,7 @@
     {
       "region_id": 37,
       "region_name_de": "Oberaargau",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": -0.18,
@@ -196,7 +196,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 42,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -229,14 +229,14 @@
         {
           "station_id": "2450",
           "station_name": "Zofingen (2450)",
-          "current_value": 1.5950000000000002,
+          "current_value": 1.614,
           "low_flow_threshold": 3.024,
           "min_value": 1.434
         },
         {
           "station_id": "2471",
           "station_name": "Murgenthal, Walliswil (2471)",
-          "current_value": 1.3595,
+          "current_value": 1.373,
           "low_flow_threshold": 2.118,
           "min_value": 1.078
         }
@@ -245,7 +245,7 @@
     {
       "region_id": 38,
       "region_name_de": "Oberes Emmental",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.05,
@@ -257,7 +257,7 @@
       "pct_critical": 0.1346153846153846,
       "spi_3m_percentile": 52,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -267,7 +267,7 @@
         "overall": "warning"
       },
       "precip_sum_1m": 160.6,
-      "precip_sum_3m": 297.8,
+      "precip_sum_3m": 297.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 2,
       "hydro_index": 2,
@@ -290,7 +290,7 @@
         {
           "station_id": "2070",
           "station_name": "Emmenmatt, nur Hauptstation (2070)",
-          "current_value": 1.859,
+          "current_value": 1.8426666666666665,
           "low_flow_threshold": 3.421,
           "min_value": 0.67
         }
@@ -299,7 +299,7 @@
     {
       "region_id": 41,
       "region_name_de": "Östliches Berner Oberland",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": -0.67,
@@ -311,7 +311,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 24,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -344,14 +344,14 @@
         {
           "station_id": "2019",
           "station_name": "Brienzwiler (2019)",
-          "current_value": 27.812,
+          "current_value": 23.245333333333335,
           "low_flow_threshold": 14.701,
           "min_value": 7.024
         },
         {
           "station_id": "2109",
           "station_name": "Gsteig (2109)",
-          "current_value": 2.995,
+          "current_value": 2.9770000000000003,
           "low_flow_threshold": 3.48,
           "min_value": 2.37
         }
@@ -375,7 +375,7 @@
     "4": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -387,9 +387,9 @@
   "n_regions_dry": 4,
   "cdi_min_dry": 2,
   "cdi_max_dry": 4,
-  "cdi_situation_delta": -2,
+  "cdi_situation_delta": -3,
   "mean_precip_sum_1m": 156.9,
-  "mean_precip_sum_3m": 272.6,
+  "mean_precip_sum_3m": 272.5,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

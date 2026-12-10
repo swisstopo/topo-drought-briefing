@@ -2,13 +2,13 @@
   "canton_id": 14,
   "canton_name_de": "Schaffhausen",
   "canton_name_fr": "Schaffhouse",
-  "data_timestamp": "2026-12-09T00:00:00",
+  "data_timestamp": "2026-12-10T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": 0.01,
@@ -20,7 +20,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 47,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -30,7 +30,7 @@
         "overall": "warning"
       },
       "precip_sum_1m": 137.0,
-      "precip_sum_3m": 221.4,
+      "precip_sum_3m": 221.5,
       "precip_1m_index": 1,
       "soil_moisture_index": 4,
       "hydro_index": 3,
@@ -53,21 +53,21 @@
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 1.6405,
+          "current_value": 1.7256666666666665,
           "low_flow_threshold": 2.958,
           "min_value": 1.222
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.1275,
+          "current_value": 0.14,
           "low_flow_threshold": 0.277,
           "min_value": 0.1
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 0.9035,
+          "current_value": 0.935,
           "low_flow_threshold": 1.724,
           "min_value": 0.582
         }
@@ -87,7 +87,7 @@
     "3": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -101,7 +101,7 @@
   "cdi_max_dry": 4,
   "cdi_situation_delta": -3,
   "mean_precip_sum_1m": 137.0,
-  "mean_precip_sum_3m": 221.4,
+  "mean_precip_sum_3m": 221.5,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

@@ -2,13 +2,13 @@
   "canton_id": 17,
   "canton_name_de": "St. Gallen",
   "canton_name_fr": "Saint-Gall",
-  "data_timestamp": "2026-12-09T00:00:00",
+  "data_timestamp": "2026-12-10T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 43,
       "region_name_de": "Zürichseebecken",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.4,
@@ -20,7 +20,7 @@
       "pct_critical": 0.23076923076923078,
       "spi_3m_percentile": 34,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,7 +53,7 @@
         {
           "station_id": "ZH582",
           "station_name": "Rüti (ZH582)",
-          "current_value": 0.611,
+          "current_value": 0.6193333333333334,
           "low_flow_threshold": 1.043,
           "min_value": 0.42
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.32,
@@ -74,7 +74,7 @@
       "pct_critical": 0.25,
       "spi_3m_percentile": 38,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -107,7 +107,7 @@
         {
           "station_id": "2181",
           "station_name": "Halden (2181)",
-          "current_value": 8.539,
+          "current_value": 8.112666666666666,
           "low_flow_threshold": 11.971,
           "min_value": 4.036
         }
@@ -116,7 +116,7 @@
     {
       "region_id": 48,
       "region_name_de": "Glarner Alpen",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.72,
@@ -128,7 +128,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 21,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -161,7 +161,7 @@
         {
           "station_id": "2104",
           "station_name": "Weesen, Biäsche (2104)",
-          "current_value": 24.283,
+          "current_value": 24.876,
           "low_flow_threshold": 24.128,
           "min_value": 16.659
         }
@@ -170,7 +170,7 @@
     {
       "region_id": 51,
       "region_name_de": "Rheintal",
-      "data_timestamp": "2026-12-09T00:00:00",
+      "data_timestamp": "2026-12-10T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.45,
@@ -182,7 +182,7 @@
       "pct_critical": 0.23076923076923078,
       "spi_3m_percentile": 32,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -207,29 +207,29 @@
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
-        "n_low": 3,
+        "n_low": 2,
         "n_very_low": 2,
-        "pct_low": 100
+        "pct_low": 67
       },
       "hydro_stations": [
         {
           "station_id": "2139",
           "station_name": "St. Margrethen (2139)",
-          "current_value": 4.596,
+          "current_value": 4.682333333333333,
           "low_flow_threshold": 6.429,
           "min_value": 4.034
         },
         {
           "station_id": "2187",
           "station_name": "Salez (2187)",
-          "current_value": 3.6635,
+          "current_value": 3.7086666666666663,
           "low_flow_threshold": 4.235,
           "min_value": 2.89
         },
         {
           "station_id": "2410",
           "station_name": "Ruggell (2410)",
-          "current_value": 2.829,
+          "current_value": 2.9403333333333332,
           "low_flow_threshold": 2.882,
           "min_value": 2.053
         }
@@ -252,7 +252,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -275,8 +275,8 @@
   "max_vhi_index": 1,
   "discharge": {
     "n_total": 6,
-    "n_low": 5,
+    "n_low": 4,
     "n_very_low": 2,
-    "pct_low": 83
+    "pct_low": 67
   }
 }
