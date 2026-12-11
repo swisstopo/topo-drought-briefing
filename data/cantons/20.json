@@ -2,13 +2,13 @@
   "canton_id": 20,
   "canton_name_de": "Thurgau",
   "canton_name_fr": "Thurgovie",
-  "data_timestamp": "2026-12-10T00:00:00",
+  "data_timestamp": "2026-12-11T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-10T00:00:00",
+      "data_timestamp": "2026-12-11T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": 0.01,
@@ -20,7 +20,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 47,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -45,29 +45,29 @@
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
-        "n_low": 3,
-        "n_very_low": 1,
-        "pct_low": 100
+        "n_low": 2,
+        "n_very_low": 0,
+        "pct_low": 67
       },
       "hydro_stations": [
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 1.7256666666666665,
+          "current_value": 3.0337500000000004,
           "low_flow_threshold": 2.958,
           "min_value": 1.222
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.14,
+          "current_value": 0.245,
           "low_flow_threshold": 0.277,
           "min_value": 0.1
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 0.935,
+          "current_value": 1.5067499999999998,
           "low_flow_threshold": 1.724,
           "min_value": 0.582
         }
@@ -87,7 +87,7 @@
     "3": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -110,8 +110,8 @@
   "max_vhi_index": 1,
   "discharge": {
     "n_total": 3,
-    "n_low": 3,
-    "n_very_low": 1,
-    "pct_low": 100
+    "n_low": 2,
+    "n_very_low": 0,
+    "pct_low": 67
   }
 }
