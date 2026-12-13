@@ -2,13 +2,13 @@
   "canton_id": 24,
   "canton_name_de": "Neuchâtel",
   "canton_name_fr": "Neuchâtel",
-  "data_timestamp": "2026-12-12T00:00:00",
+  "data_timestamp": "2026-12-13T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 53,
       "region_name_de": "Freiberge",
-      "data_timestamp": "2026-12-12T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.0,
@@ -20,7 +20,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 49,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,7 +53,7 @@
         {
           "station_id": "2370",
           "station_name": "Le Noirmont, La Goule (2370)",
-          "current_value": 28.924400000000002,
+          "current_value": 36.71966666666667,
           "low_flow_threshold": 11.787,
           "min_value": 1.205
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 54,
       "region_name_de": "westlicher Jura",
-      "data_timestamp": "2026-12-12T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.28,
@@ -74,7 +74,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 61,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -105,28 +105,28 @@
         {
           "station_id": "2378",
           "station_name": "Orbe, Le Chalet (2378)",
-          "current_value": 15.8858,
+          "current_value": 19.021833333333333,
           "low_flow_threshold": 6.84,
           "min_value": 1.834
         },
         {
           "station_id": "2458",
           "station_name": "Valangin (2458)",
-          "current_value": 1.754,
+          "current_value": 1.7931666666666668,
           "low_flow_threshold": 0.28,
           "min_value": 0.062
         },
         {
           "station_id": "2480",
           "station_name": "Boudry (2480)",
-          "current_value": 13.959800000000001,
+          "current_value": 19.0805,
           "low_flow_threshold": 4.123,
           "min_value": 1.225
         },
         {
           "station_id": "2493",
           "station_name": "Gland, Route Suisse (2493)",
-          "current_value": 2.4082,
+          "current_value": 2.641,
           "low_flow_threshold": 0.71,
           "min_value": 0.178
         }
@@ -146,7 +146,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.95,
     "missing_columns": [
       "vhi"
