@@ -2,25 +2,25 @@
   "canton_id": 11,
   "canton_name_de": "Solothurn",
   "canton_name_fr": "Soleure",
-  "data_timestamp": "2026-12-13T00:00:00",
+  "data_timestamp": "2026-12-14T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-13T00:00:00",
+      "data_timestamp": "2026-12-14T00:00:00",
       "source": "api",
-      "cdi": 2,
-      "spi_3m": 0.07,
-      "soil_moisture_pct": 91.1,
+      "cdi": 1,
+      "spi_3m": 0.37,
+      "soil_moisture_pct": 97.9,
       "vhi": 52.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": -0.03,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.3,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 53,
+      "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,10 +29,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 141.4,
-      "precip_sum_3m": 256.5,
+      "precip_sum_1m": 133.0,
+      "precip_sum_3m": 283.1,
       "precip_1m_index": 1,
-      "soil_moisture_index": 2,
+      "soil_moisture_index": 1,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -41,7 +41,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": -1,
+      "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
@@ -53,21 +53,21 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 16.5865,
+          "current_value": 17.306857142857144,
           "low_flow_threshold": 7.376,
           "min_value": 2.368
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 5.022833333333333,
+          "current_value": 4.998142857142858,
           "low_flow_threshold": 1.423,
           "min_value": 0.289
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 2.797166666666667,
+          "current_value": 2.9424285714285716,
           "low_flow_threshold": 1.447,
           "min_value": 0.387
         }
@@ -76,19 +76,19 @@
     {
       "region_id": 32,
       "region_name_de": "Balsthal",
-      "data_timestamp": "2026-12-13T00:00:00",
+      "data_timestamp": "2026-12-14T00:00:00",
       "source": "api",
-      "cdi": 2,
-      "spi_3m": -0.07,
-      "soil_moisture_pct": 99.4,
+      "cdi": 1,
+      "spi_3m": 0.27,
+      "soil_moisture_pct": 100.0,
       "vhi": 49.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": -0.060000000000000005,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.34,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 49,
+      "spi_3m_percentile": 64,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -97,10 +97,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 156.5,
-      "precip_sum_3m": 283.3,
+      "precip_sum_1m": 173.8,
+      "precip_sum_3m": 321.6,
       "precip_1m_index": 1,
-      "soil_moisture_index": 2,
+      "soil_moisture_index": 1,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -109,7 +109,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": -1,
+      "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
         "n_total": 2,
@@ -121,14 +121,14 @@
         {
           "station_id": "2307",
           "station_name": "Sonceboz (2307)",
-          "current_value": 6.575333333333334,
+          "current_value": 6.846428571428572,
           "low_flow_threshold": 1.982,
           "min_value": 0.569
         },
         {
           "station_id": "2434",
           "station_name": "Olten, Hammermühle (2434)",
-          "current_value": 4.8468333333333335,
+          "current_value": 4.806571428571429,
           "low_flow_threshold": 1.337,
           "min_value": 0.251
         }
@@ -137,19 +137,19 @@
     {
       "region_id": 33,
       "region_name_de": "Unteres Emmental",
-      "data_timestamp": "2026-12-13T00:00:00",
+      "data_timestamp": "2026-12-14T00:00:00",
       "source": "api",
-      "cdi": 2,
-      "spi_3m": -0.26,
-      "soil_moisture_pct": 98.5,
+      "cdi": 1,
+      "spi_3m": 0.08,
+      "soil_moisture_pct": 99.6,
       "vhi": 43.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": 0.010000000000000009,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.34,
       "vhi_delta": 0.0,
       "pct_critical": 0.07692307692307693,
-      "spi_3m_percentile": 39,
+      "spi_3m_percentile": 55,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -158,11 +158,11 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 136.3,
-      "precip_sum_3m": 227.4,
+      "precip_sum_1m": 148.1,
+      "precip_sum_3m": 252.7,
       "precip_1m_index": 1,
-      "soil_moisture_index": 2,
-      "hydro_index": 2,
+      "soil_moisture_index": 1,
+      "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
@@ -170,7 +170,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 2,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": 1,
       "vhi_index": 1,
       "discharge": {
         "n_total": 1,
@@ -182,7 +182,7 @@
         {
           "station_id": "2500",
           "station_name": "Ittigen (2500)",
-          "current_value": 0.749,
+          "current_value": 0.7407142857142857,
           "low_flow_threshold": 0.591,
           "min_value": 0.388
         }
@@ -191,19 +191,19 @@
     {
       "region_id": 37,
       "region_name_de": "Oberaargau",
-      "data_timestamp": "2026-12-13T00:00:00",
+      "data_timestamp": "2026-12-14T00:00:00",
       "source": "api",
-      "cdi": 4,
-      "spi_3m": -0.18,
-      "soil_moisture_pct": 95.6,
+      "cdi": 3,
+      "spi_3m": 0.22,
+      "soil_moisture_pct": 97.5,
       "vhi": 43.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": 0.020000000000000018,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.4,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 42,
+      "spi_3m_percentile": 60,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -212,11 +212,11 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 140.1,
-      "precip_sum_3m": 230.2,
+      "precip_sum_1m": 144.9,
+      "precip_sum_3m": 260.2,
       "precip_1m_index": 1,
-      "soil_moisture_index": 4,
-      "hydro_index": 4,
+      "soil_moisture_index": 3,
+      "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
@@ -224,7 +224,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 4,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": 1,
       "vhi_index": 1,
       "discharge": {
         "n_total": 2,
@@ -236,14 +236,14 @@
         {
           "station_id": "2450",
           "station_name": "Zofingen (2450)",
-          "current_value": 3.474,
+          "current_value": 3.463,
           "low_flow_threshold": 3.024,
           "min_value": 1.434
         },
         {
           "station_id": "2471",
           "station_name": "Murgenthal, Walliswil (2471)",
-          "current_value": 2.8988333333333336,
+          "current_value": 2.8484285714285713,
           "low_flow_threshold": 2.118,
           "min_value": 1.078
         }
@@ -257,16 +257,14 @@
     "1": 4
   },
   "n_regions_by_soil_moisture_index": {
-    "2": 3,
-    "4": 1
+    "1": 3,
+    "3": 1
   },
   "n_regions_by_hydro_index": {
-    "1": 2,
-    "2": 1,
-    "4": 1
+    "1": 4
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -275,16 +273,16 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 4,
-  "cdi_min_dry": 2,
-  "cdi_max_dry": 4,
-  "cdi_situation_delta": -2,
-  "mean_precip_sum_1m": 143.6,
-  "mean_precip_sum_3m": 249.3,
+  "n_regions_dry": 1,
+  "cdi_min_dry": 3,
+  "cdi_max_dry": 3,
+  "cdi_situation_delta": 2,
+  "mean_precip_sum_1m": 149.9,
+  "mean_precip_sum_3m": 279.4,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
-  "n_regions_with_soil_moisture_deficit": 4,
+  "n_regions_with_soil_moisture_deficit": 1,
   "n_regions_with_vhi_stress": 0,
   "max_vhi_index": 1,
   "discharge": {

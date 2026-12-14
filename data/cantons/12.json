@@ -2,25 +2,25 @@
   "canton_id": 12,
   "canton_name_de": "Basel-Stadt",
   "canton_name_fr": "Bâle-Ville",
-  "data_timestamp": "2026-12-13T00:00:00",
+  "data_timestamp": "2026-12-14T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-13T00:00:00",
+      "data_timestamp": "2026-12-14T00:00:00",
       "source": "api",
-      "cdi": 2,
-      "spi_3m": 0.07,
-      "soil_moisture_pct": 91.1,
+      "cdi": 1,
+      "spi_3m": 0.37,
+      "soil_moisture_pct": 97.9,
       "vhi": 52.0,
-      "cdi_trend": 1,
-      "spi_3m_delta": -0.03,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.3,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 53,
+      "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,10 +29,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 141.4,
-      "precip_sum_3m": 256.5,
+      "precip_sum_1m": 133.0,
+      "precip_sum_3m": 283.1,
       "precip_1m_index": 1,
-      "soil_moisture_index": 2,
+      "soil_moisture_index": 1,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -41,7 +41,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": -1,
+      "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
@@ -53,21 +53,21 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 16.5865,
+          "current_value": 17.306857142857144,
           "low_flow_threshold": 7.376,
           "min_value": 2.368
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 5.022833333333333,
+          "current_value": 4.998142857142858,
           "low_flow_threshold": 1.423,
           "min_value": 0.289
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 2.797166666666667,
+          "current_value": 2.9424285714285716,
           "low_flow_threshold": 1.447,
           "min_value": 0.387
         }
@@ -81,13 +81,13 @@
     "1": 1
   },
   "n_regions_by_soil_moisture_index": {
-    "2": 1
+    "1": 1
   },
   "n_regions_by_hydro_index": {
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -96,16 +96,16 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 1,
-  "cdi_min_dry": 2,
-  "cdi_max_dry": 2,
-  "cdi_situation_delta": -1,
-  "mean_precip_sum_1m": 141.4,
-  "mean_precip_sum_3m": 256.5,
+  "n_regions_dry": 0,
+  "cdi_min_dry": null,
+  "cdi_max_dry": null,
+  "cdi_situation_delta": 0,
+  "mean_precip_sum_1m": 133.0,
+  "mean_precip_sum_3m": 283.1,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
-  "n_regions_with_soil_moisture_deficit": 1,
+  "n_regions_with_soil_moisture_deficit": 0,
   "n_regions_with_vhi_stress": 0,
   "max_vhi_index": 1,
   "discharge": {
