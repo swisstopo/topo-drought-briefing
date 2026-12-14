@@ -2,25 +2,25 @@
   "canton_id": 4,
   "canton_name_de": "Uri",
   "canton_name_fr": "Uri",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-13T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 44,
       "region_name_de": "östliche Zentralschweiz",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.01,
-      "soil_moisture_pct": 99.2,
+      "spi_3m": -0.46,
+      "soil_moisture_pct": 98.9,
       "vhi": 42.0,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.47000000000000003,
+      "spi_3m_delta": 0.10999999999999993,
       "vhi_delta": 0.0,
       "pct_critical": 0.09615384615384616,
-      "spi_3m_percentile": 49,
+      "spi_3m_percentile": 30,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 199.0,
-      "precip_sum_3m": 371.6,
+      "precip_sum_1m": 163.9,
+      "precip_sum_3m": 330.4,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,28 +53,28 @@
         {
           "station_id": "2084",
           "station_name": "Ingenbohl (2084)",
-          "current_value": 13.663142857142859,
+          "current_value": 13.743666666666668,
           "low_flow_threshold": 4.673,
           "min_value": 1.322
         },
         {
           "station_id": "2300",
           "station_name": "Euthal, Rüti (2300)",
-          "current_value": 4.5285714285714285,
+          "current_value": 4.759666666666667,
           "low_flow_threshold": 0.526,
           "min_value": 0.161
         },
         {
           "station_id": "2604",
           "station_name": "Biberbrugg (2604)",
-          "current_value": 2.523714285714285,
+          "current_value": 2.666,
           "low_flow_threshold": 0.298,
           "min_value": 0.084
         },
         {
           "station_id": "2609",
           "station_name": "Einsiedeln (2609)",
-          "current_value": 4.072857142857142,
+          "current_value": 4.306333333333333,
           "low_flow_threshold": 0.611,
           "min_value": 0.191
         }
@@ -83,19 +83,19 @@
     {
       "region_id": 45,
       "region_name_de": "Urner Alpen",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 4,
-      "spi_3m": -0.78,
-      "soil_moisture_pct": 86.8,
+      "spi_3m": -1.32,
+      "soil_moisture_pct": 86.0,
       "vhi": 39.0,
-      "cdi_trend": 0,
-      "spi_3m_delta": 0.54,
+      "cdi_trend": 1,
+      "spi_3m_delta": 0.06999999999999984,
       "vhi_delta": 0.0,
       "pct_critical": 0.11538461538461539,
-      "spi_3m_percentile": 21,
+      "spi_3m_percentile": 9,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -104,19 +104,19 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 166.1,
-      "precip_sum_3m": 290.2,
+      "precip_sum_1m": 126.8,
+      "precip_sum_3m": 246.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 5,
-      "hydro_index": 1,
+      "hydro_index": 3,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
       "cdi_forecast_week2": 4,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 5,
+      "soil_moisture_index_forecast": 4,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 2,
       "discharge": {
         "n_total": 2,
@@ -128,14 +128,14 @@
         {
           "station_id": "2056",
           "station_name": "Seedorf (2056)",
-          "current_value": 15.300428571428572,
+          "current_value": 15.652499999999998,
           "low_flow_threshold": 15.135,
           "min_value": 6.999
         },
         {
           "station_id": "2276",
           "station_name": "Isenthal (2276)",
-          "current_value": 0.9702857142857143,
+          "current_value": 0.9796666666666667,
           "low_flow_threshold": 0.525,
           "min_value": 0.309
         }
@@ -144,19 +144,19 @@
     {
       "region_id": 48,
       "region_name_de": "Glarner Alpen",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": -0.09,
-      "soil_moisture_pct": 97.2,
+      "cdi": 2,
+      "spi_3m": -0.72,
+      "soil_moisture_pct": 96.6,
       "vhi": 42.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.63,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.12,
       "vhi_delta": 0.0,
       "pct_critical": 0.11538461538461539,
-      "spi_3m_percentile": 45,
+      "spi_3m_percentile": 21,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -165,8 +165,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 202.0,
-      "precip_sum_3m": 342.9,
+      "precip_sum_1m": 145.0,
+      "precip_sum_3m": 282.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -189,7 +189,7 @@
         {
           "station_id": "2104",
           "station_name": "Weesen, Biäsche (2104)",
-          "current_value": 29.150142857142857,
+          "current_value": 28.171000000000003,
           "low_flow_threshold": 24.128,
           "min_value": 16.659
         }
@@ -207,10 +207,11 @@
     "5": 1
   },
   "n_regions_by_hydro_index": {
-    "1": 3
+    "1": 2,
+    "3": 1
   },
   "quality": {
-    "data_age_days": 0,
+    "data_age_days": 1,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -219,12 +220,12 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 1,
-  "cdi_min_dry": 4,
+  "n_regions_dry": 2,
+  "cdi_min_dry": 2,
   "cdi_max_dry": 4,
-  "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 189.0,
-  "mean_precip_sum_3m": 334.9,
+  "cdi_situation_delta": -1,
+  "mean_precip_sum_1m": 145.2,
+  "mean_precip_sum_3m": 286.5,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

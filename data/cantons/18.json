@@ -2,25 +2,25 @@
   "canton_id": 18,
   "canton_name_de": "Graubünden",
   "canton_name_fr": "Grisons",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-13T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 46,
       "region_name_de": "Surselva",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 3,
-      "spi_3m": -0.98,
-      "soil_moisture_pct": 80.9,
+      "cdi": 4,
+      "spi_3m": -1.33,
+      "soil_moisture_pct": 79.3,
       "vhi": 32.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.3500000000000001,
+      "cdi_trend": 1,
+      "spi_3m_delta": 0.06999999999999984,
       "vhi_delta": 0.0,
       "pct_critical": 0.09615384615384616,
-      "spi_3m_percentile": 15,
+      "spi_3m_percentile": 8,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,19 +29,19 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 125.0,
-      "precip_sum_3m": 229.7,
+      "precip_sum_1m": 89.1,
+      "precip_sum_3m": 200.5,
       "precip_1m_index": 1,
-      "soil_moisture_index": 3,
+      "soil_moisture_index": 4,
       "hydro_index": 1,
       "warnlevel": 2,
       "warnlevel_info_de": "Mässige Gefahr",
       "warnlevel_info_fr": "Danger limité",
-      "cdi_forecast_week2": 3,
+      "cdi_forecast_week2": 2,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 3,
+      "soil_moisture_index_forecast": 2,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -2,
       "vhi_index": 2,
       "discharge": {
         "n_total": 1,
@@ -53,7 +53,7 @@
         {
           "station_id": "2033",
           "station_name": "Ilanz (2033)",
-          "current_value": 17.579714285714285,
+          "current_value": 19.642500000000002,
           "low_flow_threshold": 16.62,
           "min_value": 8.911
         }
@@ -62,19 +62,19 @@
     {
       "region_id": 49,
       "region_name_de": "nördliches Mittelbünden",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 3,
-      "spi_3m": -1.06,
-      "soil_moisture_pct": 83.4,
+      "cdi": 4,
+      "spi_3m": -1.27,
+      "soil_moisture_pct": 81.8,
       "vhi": 35.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.20999999999999996,
+      "cdi_trend": 1,
+      "spi_3m_delta": 0.10999999999999988,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 15,
+      "spi_3m_percentile": 11,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -83,11 +83,11 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 77.8,
-      "precip_sum_3m": 170.1,
+      "precip_sum_1m": 59.6,
+      "precip_sum_3m": 161.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 3,
-      "hydro_index": 1,
+      "hydro_index": 4,
       "warnlevel": 2,
       "warnlevel_info_de": "Mässige Gefahr",
       "warnlevel_info_fr": "Danger limité",
@@ -107,7 +107,7 @@
         {
           "station_id": "2498",
           "station_name": "Castrisch (2498)",
-          "current_value": 20.958142857142857,
+          "current_value": 23.172166666666666,
           "low_flow_threshold": 3.045,
           "min_value": 1.028
         }
@@ -116,19 +116,19 @@
     {
       "region_id": 50,
       "region_name_de": "südliches Mittelbünden",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 4,
-      "spi_3m": -1.18,
-      "soil_moisture_pct": 80.0,
+      "spi_3m": -1.1,
+      "soil_moisture_pct": 81.2,
       "vhi": 32.0,
       "cdi_trend": 0,
-      "spi_3m_delta": -0.07999999999999985,
+      "spi_3m_delta": 0.08999999999999986,
       "vhi_delta": 0.0,
       "pct_critical": 0.07692307692307693,
-      "spi_3m_percentile": 10,
+      "spi_3m_percentile": 12,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -137,8 +137,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 53.5,
-      "precip_sum_3m": 155.5,
+      "precip_sum_1m": 52.8,
+      "precip_sum_3m": 167.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 4,
       "hydro_index": 4,
@@ -161,14 +161,14 @@
         {
           "station_id": "2141",
           "station_name": "Tiefencastel (2141)",
-          "current_value": 5.293428571428572,
+          "current_value": 5.378166666666668,
           "low_flow_threshold": 6.904,
           "min_value": 5.526
         },
         {
           "station_id": "2355",
           "station_name": "Davos, Frauenkirch (2355)",
-          "current_value": 2.325714285714286,
+          "current_value": 2.1246666666666667,
           "low_flow_threshold": 1.96,
           "min_value": 1.384
         }
@@ -177,19 +177,19 @@
     {
       "region_id": 52,
       "region_name_de": "Prättigau",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 3,
-      "spi_3m": -0.32,
-      "soil_moisture_pct": 88.3,
+      "spi_3m": -0.86,
+      "soil_moisture_pct": 86.2,
       "vhi": 38.0,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.54,
+      "spi_3m_delta": 0.15000000000000002,
       "vhi_delta": 0.0,
       "pct_critical": 0.15384615384615385,
-      "spi_3m_percentile": 36,
+      "spi_3m_percentile": 17,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -198,8 +198,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 120.6,
-      "precip_sum_3m": 223.0,
+      "precip_sum_1m": 77.1,
+      "precip_sum_3m": 188.5,
       "precip_1m_index": 1,
       "soil_moisture_index": 3,
       "hydro_index": 1,
@@ -222,7 +222,7 @@
         {
           "station_id": "2150",
           "station_name": "Felsenbach (2150)",
-          "current_value": 8.428142857142857,
+          "current_value": 8.553333333333333,
           "low_flow_threshold": 7.328,
           "min_value": 4.243
         }
@@ -231,27 +231,27 @@
     {
       "region_id": 63,
       "region_name_de": "Nordtessin",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 3,
-      "spi_3m": -1.1,
-      "soil_moisture_pct": 90.5,
+      "spi_3m": -1.04,
+      "soil_moisture_pct": 90.4,
       "vhi": 44.0,
-      "cdi_trend": 0,
-      "spi_3m_delta": -0.06000000000000005,
+      "cdi_trend": -1,
+      "spi_3m_delta": 0.030000000000000027,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
-      "spi_3m_percentile": 13,
+      "spi_3m_percentile": 14,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
         "overall": "ok"
       },
-      "precip_sum_1m": 52.3,
-      "precip_sum_3m": 224.5,
+      "precip_sum_1m": 61.9,
+      "precip_sum_3m": 235.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 4,
@@ -274,7 +274,7 @@
         {
           "station_id": "2494",
           "station_name": "Pollegio, Campagna (2494)",
-          "current_value": 8.739857142857144,
+          "current_value": 9.035,
           "low_flow_threshold": 11.928,
           "min_value": 6.285
         }
@@ -283,28 +283,28 @@
     {
       "region_id": 64,
       "region_name_de": "Östliches Tessin",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 2,
-      "spi_3m": -1.12,
-      "soil_moisture_pct": 80.2,
+      "spi_3m": -0.92,
+      "soil_moisture_pct": 83.9,
       "vhi": 53.0,
       "cdi_trend": 0,
-      "spi_3m_delta": -0.20000000000000007,
+      "spi_3m_delta": 0.09999999999999998,
       "vhi_delta": 0.0,
       "pct_critical": 0.0,
-      "spi_3m_percentile": 12,
+      "spi_3m_percentile": 17,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
         "overall": "ok"
       },
-      "precip_sum_1m": 25.9,
-      "precip_sum_3m": 204.0,
-      "precip_1m_index": 2,
+      "precip_sum_1m": 45.8,
+      "precip_sum_3m": 247.5,
+      "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 2,
       "warnlevel": 1,
@@ -313,7 +313,7 @@
       "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
-      "precip_deficit_delta": -1,
+      "precip_deficit_delta": 0,
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
@@ -326,7 +326,7 @@
         {
           "station_id": "2420",
           "station_name": "Lumino, Sassello (2420)",
-          "current_value": 5.848428571428571,
+          "current_value": 6.27,
           "low_flow_threshold": 6.716,
           "min_value": 3.168
         }
@@ -335,27 +335,27 @@
     {
       "region_id": 66,
       "region_name_de": "Bündner Südtäler",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 3,
-      "spi_3m": -1.04,
-      "soil_moisture_pct": 66.5,
+      "spi_3m": -0.66,
+      "soil_moisture_pct": 66.8,
       "vhi": 33.0,
       "cdi_trend": 0,
-      "spi_3m_delta": -0.38,
+      "spi_3m_delta": 0.04999999999999993,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
-      "spi_3m_percentile": 15,
+      "spi_3m_percentile": 26,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
         "overall": "ok"
       },
-      "precip_sum_1m": 35.5,
-      "precip_sum_3m": 168.8,
+      "precip_sum_1m": 57.9,
+      "precip_sum_3m": 216.0,
       "precip_1m_index": 1,
       "soil_moisture_index": 4,
       "hydro_index": 2,
@@ -378,14 +378,14 @@
         {
           "station_id": "0078",
           "station_name": "Le Prese (0078)",
-          "current_value": 3.565142857142857,
+          "current_value": 3.7046666666666668,
           "low_flow_threshold": 2.672,
           "min_value": 1.454
         },
         {
           "station_id": "2617",
           "station_name": "Müstair (2617)",
-          "current_value": 1.1297142857142857,
+          "current_value": 1.1318333333333332,
           "low_flow_threshold": 1.334,
           "min_value": 0.897
         }
@@ -394,19 +394,19 @@
     {
       "region_id": 67,
       "region_name_de": "Oberengadin",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 2,
-      "spi_3m": -1.04,
-      "soil_moisture_pct": 62.4,
+      "spi_3m": -0.69,
+      "soil_moisture_pct": 63.6,
       "vhi": 21.0,
       "cdi_trend": 0,
-      "spi_3m_delta": -0.3500000000000001,
+      "spi_3m_delta": 0.09000000000000008,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
-      "spi_3m_percentile": 14,
+      "spi_3m_percentile": 25,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -415,19 +415,19 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 39.2,
-      "precip_sum_3m": 150.1,
+      "precip_sum_1m": 56.6,
+      "precip_sum_3m": 190.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 2,
-      "hydro_index": 2,
+      "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 2,
+      "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 3,
       "discharge": {
         "n_total": 4,
@@ -439,28 +439,28 @@
         {
           "station_id": "2105",
           "station_name": "St. Moritzbad (2105)",
-          "current_value": 1.153,
+          "current_value": 1.1556666666666666,
           "low_flow_threshold": 1.323,
           "min_value": 0.737
         },
         {
           "station_id": "2256",
           "station_name": "Pontresina (2256)",
-          "current_value": 3.220571428571428,
+          "current_value": 3.7054999999999993,
           "low_flow_threshold": 0.33,
           "min_value": 0.063
         },
         {
           "station_id": "2262",
           "station_name": "Pontresina (2262)",
-          "current_value": 0.9544285714285713,
+          "current_value": 0.8551666666666667,
           "low_flow_threshold": 0.63,
           "min_value": 0.349
         },
         {
           "station_id": "2263",
           "station_name": "La Punt-Chamues-ch (2263)",
-          "current_value": 0.7788571428571428,
+          "current_value": 0.7708333333333334,
           "low_flow_threshold": 0.839,
           "min_value": 0.714
         }
@@ -469,19 +469,19 @@
     {
       "region_id": 68,
       "region_name_de": "Unterengadin",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 2,
-      "spi_3m": -0.57,
-      "soil_moisture_pct": 64.5,
+      "cdi": 3,
+      "spi_3m": -0.43,
+      "soil_moisture_pct": 64.7,
       "vhi": 21.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": -0.13999999999999996,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.12000000000000005,
       "vhi_delta": 0.0,
       "pct_critical": 0.019230769230769232,
-      "spi_3m_percentile": 27,
+      "spi_3m_percentile": 33,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -490,19 +490,19 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 64.9,
-      "precip_sum_3m": 164.9,
+      "precip_sum_1m": 61.7,
+      "precip_sum_3m": 184.0,
       "precip_1m_index": 1,
       "soil_moisture_index": 2,
-      "hydro_index": 2,
+      "hydro_index": 3,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
       "cdi_forecast_week2": 2,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 2,
+      "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 3,
       "discharge": {
         "n_total": 2,
@@ -514,14 +514,14 @@
         {
           "station_id": "2304",
           "station_name": "Zernez, Punt la Drossa (2304)",
-          "current_value": 0.4034285714285714,
+          "current_value": 0.4045,
           "low_flow_threshold": 0.501,
           "min_value": 0.354
         },
         {
           "station_id": "2319",
           "station_name": "Zernez (2319)",
-          "current_value": 0.4058571428571428,
+          "current_value": 0.26816666666666666,
           "low_flow_threshold": 0.213,
           "min_value": 0.151
         }
@@ -532,22 +532,22 @@
   "max_warnlevel_info_de": "Mässige Gefahr",
   "max_warnlevel_info_fr": "Danger limité",
   "n_regions_by_precip_index": {
-    "1": 8,
-    "2": 1
+    "1": 9
   },
   "n_regions_by_soil_moisture_index": {
-    "3": 3,
-    "4": 2,
+    "4": 3,
+    "3": 2,
     "1": 2,
     "2": 2
   },
   "n_regions_by_hydro_index": {
     "1": 3,
-    "4": 2,
-    "2": 4
+    "4": 3,
+    "2": 2,
+    "3": 1
   },
   "quality": {
-    "data_age_days": 0,
+    "data_age_days": 1,
     "coverage_pct": 0.9333333333333333,
     "missing_columns": [
       "vhi"
@@ -559,12 +559,12 @@
   "n_regions_dry": 9,
   "cdi_min_dry": 2,
   "cdi_max_dry": 4,
-  "cdi_situation_delta": -9,
-  "mean_precip_sum_1m": 66.1,
-  "mean_precip_sum_3m": 187.8,
+  "cdi_situation_delta": -14,
+  "mean_precip_sum_1m": 62.5,
+  "mean_precip_sum_3m": 199.1,
   "precip_index_min": 1,
-  "precip_index_max": 2,
-  "n_regions_with_precip_deficit": 1,
+  "precip_index_max": 1,
+  "n_regions_with_precip_deficit": 0,
   "n_regions_with_soil_moisture_deficit": 7,
   "n_regions_with_vhi_stress": 7,
   "max_vhi_index": 3,

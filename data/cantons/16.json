@@ -2,25 +2,25 @@
   "canton_id": 16,
   "canton_name_de": "Appenzell Innerrhoden",
   "canton_name_fr": "Appenzell Rhodes-Intérieures",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-13T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.18,
-      "soil_moisture_pct": 97.0,
+      "cdi": 2,
+      "spi_3m": -0.32,
+      "soil_moisture_pct": 93.5,
       "vhi": 38.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.5,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.13,
       "vhi_delta": 0.0,
       "pct_critical": 0.25,
-      "spi_3m_percentile": 58,
+      "spi_3m_percentile": 38,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,10 +29,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 158.1,
-      "precip_sum_3m": 332.0,
+      "precip_sum_1m": 153.2,
+      "precip_sum_3m": 296.4,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 2,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -41,7 +41,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 2,
       "discharge": {
         "n_total": 1,
@@ -53,7 +53,7 @@
         {
           "station_id": "2181",
           "station_name": "Halden (2181)",
-          "current_value": 64.291,
+          "current_value": 67.57666666666667,
           "low_flow_threshold": 11.971,
           "min_value": 4.036
         }
@@ -62,19 +62,19 @@
     {
       "region_id": 51,
       "region_name_de": "Rheintal",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.06,
-      "soil_moisture_pct": 97.4,
+      "cdi": 3,
+      "spi_3m": -0.45,
+      "soil_moisture_pct": 95.6,
       "vhi": 46.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.51,
+      "cdi_trend": 0,
+      "spi_3m_delta": 0.15999999999999998,
       "vhi_delta": 0.0,
       "pct_critical": 0.23076923076923078,
-      "spi_3m_percentile": 52,
+      "spi_3m_percentile": 32,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -83,11 +83,11 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 150.0,
-      "precip_sum_3m": 284.6,
+      "precip_sum_1m": 128.1,
+      "precip_sum_3m": 253.1,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
-      "hydro_index": 1,
+      "soil_moisture_index": 3,
+      "hydro_index": 2,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
@@ -95,7 +95,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -2,
       "vhi_index": 1,
       "discharge": {
         "n_total": 3,
@@ -107,21 +107,21 @@
         {
           "station_id": "2139",
           "station_name": "St. Margrethen (2139)",
-          "current_value": 11.762714285714285,
+          "current_value": 11.838833333333334,
           "low_flow_threshold": 6.429,
           "min_value": 4.034
         },
         {
           "station_id": "2187",
           "station_name": "Salez (2187)",
-          "current_value": 8.316,
+          "current_value": 8.625166666666667,
           "low_flow_threshold": 4.235,
           "min_value": 2.89
         },
         {
           "station_id": "2410",
           "station_name": "Ruggell (2410)",
-          "current_value": 3.668,
+          "current_value": 3.7746666666666666,
           "low_flow_threshold": 2.882,
           "min_value": 2.053
         }
@@ -135,13 +135,15 @@
     "1": 2
   },
   "n_regions_by_soil_moisture_index": {
-    "1": 2
+    "2": 1,
+    "3": 1
   },
   "n_regions_by_hydro_index": {
-    "1": 2
+    "1": 1,
+    "2": 1
   },
   "quality": {
-    "data_age_days": 0,
+    "data_age_days": 1,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -150,16 +152,16 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 0,
-  "cdi_min_dry": null,
-  "cdi_max_dry": null,
-  "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 154.1,
-  "mean_precip_sum_3m": 308.3,
+  "n_regions_dry": 2,
+  "cdi_min_dry": 2,
+  "cdi_max_dry": 3,
+  "cdi_situation_delta": -3,
+  "mean_precip_sum_1m": 140.6,
+  "mean_precip_sum_3m": 274.8,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
-  "n_regions_with_soil_moisture_deficit": 0,
+  "n_regions_with_soil_moisture_deficit": 2,
   "n_regions_with_vhi_stress": 1,
   "max_vhi_index": 2,
   "discharge": {

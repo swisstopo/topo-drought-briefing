@@ -2,25 +2,25 @@
   "canton_id": 22,
   "canton_name_de": "Vaud",
   "canton_name_fr": "Vaud",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-13T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 36,
       "region_name_de": "Greyerzerland",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.67,
-      "soil_moisture_pct": 98.6,
+      "spi_3m": 0.46,
+      "soil_moisture_pct": 98.0,
       "vhi": 41.0,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.21000000000000002,
+      "spi_3m_delta": -0.019999999999999962,
       "vhi_delta": 0.0,
       "pct_critical": 0.19230769230769232,
-      "spi_3m_percentile": 79,
+      "spi_3m_percentile": 72,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 224.0,
-      "precip_sum_3m": 392.7,
+      "precip_sum_1m": 224.6,
+      "precip_sum_3m": 367.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,14 +53,14 @@
         {
           "station_id": "2160",
           "station_name": "Broc, Château d'en bas (2160)",
-          "current_value": 18.205571428571428,
+          "current_value": 18.558333333333334,
           "low_flow_threshold": 7.068,
           "min_value": 3.231
         },
         {
           "station_id": "2412",
           "station_name": "Vuippens, Château (2412)",
-          "current_value": 1.3292857142857142,
+          "current_value": 1.344,
           "low_flow_threshold": 0.448,
           "min_value": 0.126
         }
@@ -69,31 +69,29 @@
     {
       "region_id": 54,
       "region_name_de": "westlicher Jura",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.52,
-      "soil_moisture_pct": 98.4,
+      "cdi": 2,
+      "spi_3m": 0.28,
+      "soil_moisture_pct": 95.9,
       "vhi": 39.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.24,
+      "cdi_trend": 1,
+      "spi_3m_delta": -0.06999999999999995,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 71,
+      "spi_3m_percentile": 61,
       "quality": {
-        "data_age_days": 0,
-        "coverage_pct": 0.9,
-        "missing_columns": [
-          "vhi"
-        ],
+        "data_age_days": 1,
+        "coverage_pct": 1.0,
+        "missing_columns": [],
         "outlier_flags": [],
         "is_stale": false,
-        "overall": "warning"
+        "overall": "ok"
       },
-      "precip_sum_1m": 241.1,
-      "precip_sum_3m": 414.4,
+      "precip_sum_1m": 224.9,
+      "precip_sum_3m": 375.2,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 2,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -102,7 +100,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 2,
       "discharge": {
         "n_total": 4,
@@ -114,28 +112,28 @@
         {
           "station_id": "2378",
           "station_name": "Orbe, Le Chalet (2378)",
-          "current_value": 19.360999999999997,
+          "current_value": 19.021833333333333,
           "low_flow_threshold": 6.84,
           "min_value": 1.834
         },
         {
           "station_id": "2458",
           "station_name": "Valangin (2458)",
-          "current_value": 1.749,
+          "current_value": 1.7931666666666668,
           "low_flow_threshold": 0.28,
           "min_value": 0.062
         },
         {
           "station_id": "2480",
           "station_name": "Boudry (2480)",
-          "current_value": 19.687285714285714,
+          "current_value": 19.0805,
           "low_flow_threshold": 4.123,
           "min_value": 1.225
         },
         {
           "station_id": "2493",
           "station_name": "Gland, Route Suisse (2493)",
-          "current_value": 2.804142857142857,
+          "current_value": 2.641,
           "low_flow_threshold": 0.71,
           "min_value": 0.178
         }
@@ -144,19 +142,19 @@
     {
       "region_id": 55,
       "region_name_de": "westliches Mittelland",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.19,
-      "soil_moisture_pct": 99.6,
+      "cdi": 2,
+      "spi_3m": 0.05,
+      "soil_moisture_pct": 97.5,
       "vhi": 56.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.14,
+      "cdi_trend": 1,
+      "spi_3m_delta": 0.0,
       "vhi_delta": 0.0,
       "pct_critical": 0.09615384615384616,
-      "spi_3m_percentile": 60,
+      "spi_3m_percentile": 52,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -165,10 +163,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 144.4,
-      "precip_sum_3m": 269.4,
+      "precip_sum_1m": 148.5,
+      "precip_sum_3m": 257.7,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 2,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -177,7 +175,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 1,
       "discharge": {
         "n_total": 2,
@@ -189,14 +187,14 @@
         {
           "station_id": "2034",
           "station_name": "Payerne, Caserne d'aviation (2034)",
-          "current_value": 6.5360000000000005,
+          "current_value": 6.345,
           "low_flow_threshold": 3.292,
           "min_value": 0.938
         },
         {
           "station_id": "2369",
           "station_name": "Yvonand, La Mauguettaz (2369)",
-          "current_value": 0.668142857142857,
+          "current_value": 0.6568333333333333,
           "low_flow_threshold": 0.759,
           "min_value": 0.241
         }
@@ -205,19 +203,19 @@
     {
       "region_id": 56,
       "region_name_de": "Genferseebecken",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.42,
-      "soil_moisture_pct": 87.6,
+      "spi_3m": 0.36,
+      "soil_moisture_pct": 73.2,
       "vhi": null,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.06,
+      "spi_3m_delta": -0.030000000000000027,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 68,
+      "spi_3m_percentile": 66,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -226,10 +224,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 152.5,
-      "precip_sum_3m": 298.5,
+      "precip_sum_1m": 170.9,
+      "precip_sum_3m": 290.9,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 3,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -238,7 +236,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -2,
       "vhi_index": 1,
       "discharge": {
         "n_total": 1,
@@ -250,7 +248,7 @@
         {
           "station_id": "2432",
           "station_name": "Ecublens, Les Bois (2432)",
-          "current_value": 3.2357142857142853,
+          "current_value": 3.1118333333333332,
           "low_flow_threshold": 1.585,
           "min_value": 0.365
         }
@@ -259,19 +257,19 @@
     {
       "region_id": 57,
       "region_name_de": "Chablais",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-13T00:00:00",
       "source": "api",
-      "cdi": 1,
-      "spi_3m": 0.82,
-      "soil_moisture_pct": 97.6,
+      "cdi": 2,
+      "spi_3m": 0.77,
+      "soil_moisture_pct": 94.5,
       "vhi": 41.0,
-      "cdi_trend": -1,
-      "spi_3m_delta": 0.04999999999999993,
+      "cdi_trend": 1,
+      "spi_3m_delta": -0.040000000000000036,
       "vhi_delta": 0.0,
       "pct_critical": 0.1346153846153846,
-      "spi_3m_percentile": 82,
+      "spi_3m_percentile": 81,
       "quality": {
-        "data_age_days": 0,
+        "data_age_days": 1,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -280,10 +278,10 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 244.9,
-      "precip_sum_3m": 435.1,
+      "precip_sum_1m": 256.5,
+      "precip_sum_3m": 421.6,
       "precip_1m_index": 1,
-      "soil_moisture_index": 1,
+      "soil_moisture_index": 2,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
@@ -292,7 +290,7 @@
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": -1,
       "vhi_index": 1,
       "discharge": {
         "n_total": 2,
@@ -304,14 +302,14 @@
         {
           "station_id": "2203",
           "station_name": "Aigle (2203)",
-          "current_value": 3.8572857142857147,
+          "current_value": 3.8518333333333334,
           "low_flow_threshold": 2.094,
           "min_value": 1.043
         },
         {
           "station_id": "2486",
           "station_name": "Vevey, Copet (2486)",
-          "current_value": 2.3545714285714285,
+          "current_value": 2.4593333333333334,
           "low_flow_threshold": 0.682,
           "min_value": 0.268
         }
@@ -325,14 +323,16 @@
     "1": 5
   },
   "n_regions_by_soil_moisture_index": {
-    "1": 5
+    "1": 1,
+    "2": 3,
+    "3": 1
   },
   "n_regions_by_hydro_index": {
     "1": 5
   },
   "quality": {
-    "data_age_days": 0,
-    "coverage_pct": 0.9,
+    "data_age_days": 1,
+    "coverage_pct": 0.9199999999999999,
     "missing_columns": [
       "vhi"
     ],
@@ -340,16 +340,16 @@
     "is_stale": false,
     "overall": "warning"
   },
-  "n_regions_dry": 0,
-  "cdi_min_dry": null,
-  "cdi_max_dry": null,
-  "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 201.4,
-  "mean_precip_sum_3m": 362.0,
+  "n_regions_dry": 3,
+  "cdi_min_dry": 2,
+  "cdi_max_dry": 2,
+  "cdi_situation_delta": -3,
+  "mean_precip_sum_1m": 205.1,
+  "mean_precip_sum_3m": 342.7,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
-  "n_regions_with_soil_moisture_deficit": 0,
+  "n_regions_with_soil_moisture_deficit": 4,
   "n_regions_with_vhi_stress": 1,
   "max_vhi_index": 2,
   "discharge": {
