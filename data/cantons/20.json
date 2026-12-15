@@ -2,25 +2,25 @@
   "canton_id": 20,
   "canton_name_de": "Thurgau",
   "canton_name_fr": "Thurgovie",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-15T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.34,
-      "soil_moisture_pct": 97.5,
+      "spi_3m": 0.32,
+      "soil_moisture_pct": 97.6,
       "vhi": 64.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.33,
+      "spi_3m_delta": 0.31,
       "vhi_delta": 0.0,
       "pct_critical": 0.15384615384615385,
-      "spi_3m_percentile": 62,
+      "spi_3m_percentile": 61,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,15 +29,15 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 113.8,
-      "precip_sum_3m": 242.2,
+      "precip_sum_1m": 112.7,
+      "precip_sum_3m": 241.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
@@ -53,23 +53,23 @@
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 11.680714285714288,
-          "low_flow_threshold": 2.958,
-          "min_value": 1.222
+          "current_value": 8.038,
+          "low_flow_threshold": 3.17,
+          "min_value": 1.344
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.6528571428571429,
-          "low_flow_threshold": 0.277,
-          "min_value": 0.1
+          "current_value": 0.522,
+          "low_flow_threshold": 0.296,
+          "min_value": 0.107
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 4.469714285714287,
-          "low_flow_threshold": 1.724,
-          "min_value": 0.582
+          "current_value": 3.101,
+          "low_flow_threshold": 1.872,
+          "min_value": 0.68
         }
       ]
     }
@@ -87,7 +87,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -99,9 +99,9 @@
   "n_regions_dry": 0,
   "cdi_min_dry": null,
   "cdi_max_dry": null,
-  "cdi_situation_delta": 1,
-  "mean_precip_sum_1m": 113.8,
-  "mean_precip_sum_3m": 242.2,
+  "cdi_situation_delta": 0,
+  "mean_precip_sum_1m": 112.7,
+  "mean_precip_sum_3m": 241.1,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

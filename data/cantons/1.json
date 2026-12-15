@@ -2,25 +2,25 @@
   "canton_id": 1,
   "canton_name_de": "Zürich",
   "canton_name_fr": "Zurich",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-15T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 39,
       "region_name_de": "Freiamt",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 2,
-      "spi_3m": 0.27,
+      "spi_3m": 0.26,
       "soil_moisture_pct": 99.6,
       "vhi": 64.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.42000000000000004,
+      "spi_3m_delta": 0.41000000000000003,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 61,
+      "spi_3m_percentile": 60,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 127.5,
-      "precip_sum_3m": 253.5,
+      "precip_sum_1m": 126.9,
+      "precip_sum_3m": 252.9,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 2,
@@ -46,49 +46,49 @@
       "discharge": {
         "n_total": 3,
         "n_low": 2,
-        "n_very_low": 1,
+        "n_very_low": 0,
         "pct_low": 67
       },
       "hydro_stations": [
         {
           "station_id": "2416",
           "station_name": "Hitzkirch, Richensee (2416)",
-          "current_value": 0.33171428571428574,
-          "low_flow_threshold": 0.661,
+          "current_value": 0.468,
+          "low_flow_threshold": 0.733,
           "min_value": 0.185
         },
         {
           "station_id": "2417",
           "station_name": "Oberkirch (2417)",
-          "current_value": 0.32085714285714284,
-          "low_flow_threshold": 0.559,
+          "current_value": 0.356,
+          "low_flow_threshold": 0.576,
           "min_value": 0.085
         },
         {
           "station_id": "ZH572",
           "station_name": "Dietikon (ZH572)",
-          "current_value": 1.2072857142857143,
-          "low_flow_threshold": 0.473,
-          "min_value": 0.144
+          "current_value": 1.053,
+          "low_flow_threshold": 0.541,
+          "min_value": 0.193
         }
       ]
     },
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.34,
-      "soil_moisture_pct": 97.5,
+      "spi_3m": 0.32,
+      "soil_moisture_pct": 97.6,
       "vhi": 64.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.33,
+      "spi_3m_delta": 0.31,
       "vhi_delta": 0.0,
       "pct_critical": 0.15384615384615385,
-      "spi_3m_percentile": 62,
+      "spi_3m_percentile": 61,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -97,15 +97,15 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 113.8,
-      "precip_sum_3m": 242.2,
+      "precip_sum_1m": 112.7,
+      "precip_sum_3m": 241.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
       "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
@@ -121,42 +121,42 @@
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 11.680714285714288,
-          "low_flow_threshold": 2.958,
-          "min_value": 1.222
+          "current_value": 8.038,
+          "low_flow_threshold": 3.17,
+          "min_value": 1.344
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.6528571428571429,
-          "low_flow_threshold": 0.277,
-          "min_value": 0.1
+          "current_value": 0.522,
+          "low_flow_threshold": 0.296,
+          "min_value": 0.107
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 4.469714285714287,
-          "low_flow_threshold": 1.724,
-          "min_value": 0.582
+          "current_value": 3.101,
+          "low_flow_threshold": 1.872,
+          "min_value": 0.68
         }
       ]
     },
     {
       "region_id": 43,
       "region_name_de": "Zürichseebecken",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.08,
+      "spi_3m": 0.1,
       "soil_moisture_pct": 99.9,
       "vhi": 52.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.48000000000000004,
+      "spi_3m_delta": 0.5,
       "vhi_delta": 0.0,
       "pct_critical": 0.23076923076923078,
-      "spi_3m_percentile": 52,
+      "spi_3m_percentile": 53,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -165,8 +165,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 153.0,
-      "precip_sum_3m": 301.7,
+      "precip_sum_1m": 154.6,
+      "precip_sum_3m": 303.3,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -189,8 +189,8 @@
         {
           "station_id": "ZH582",
           "station_name": "Rüti (ZH582)",
-          "current_value": 3.307,
-          "low_flow_threshold": 1.043,
+          "current_value": 2.787,
+          "low_flow_threshold": 1.055,
           "min_value": 0.42
         }
       ]
@@ -198,19 +198,19 @@
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.18,
+      "spi_3m": 0.2,
       "soil_moisture_pct": 97.0,
       "vhi": 37.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.5,
+      "spi_3m_delta": 0.52,
       "vhi_delta": 0.0,
       "pct_critical": 0.25,
       "spi_3m_percentile": 58,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -219,8 +219,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 158.1,
-      "precip_sum_3m": 332.0,
+      "precip_sum_1m": 159.9,
+      "precip_sum_3m": 333.8,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -243,9 +243,9 @@
         {
           "station_id": "2181",
           "station_name": "Halden (2181)",
-          "current_value": 64.291,
-          "low_flow_threshold": 11.971,
-          "min_value": 4.036
+          "current_value": 70.117,
+          "low_flow_threshold": 11.879,
+          "min_value": 4.044
         }
       ]
     }
@@ -264,7 +264,7 @@
     "1": 3
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -276,9 +276,9 @@
   "n_regions_dry": 1,
   "cdi_min_dry": 2,
   "cdi_max_dry": 2,
-  "cdi_situation_delta": 1,
-  "mean_precip_sum_1m": 138.1,
-  "mean_precip_sum_3m": 282.4,
+  "cdi_situation_delta": 0,
+  "mean_precip_sum_1m": 138.5,
+  "mean_precip_sum_3m": 282.8,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
@@ -288,7 +288,7 @@
   "discharge": {
     "n_total": 8,
     "n_low": 2,
-    "n_very_low": 1,
+    "n_very_low": 0,
     "pct_low": 25
   }
 }

@@ -2,25 +2,25 @@
   "canton_id": 26,
   "canton_name_de": "Jura",
   "canton_name_fr": "Jura",
-  "data_timestamp": "2026-12-14T00:00:00",
+  "data_timestamp": "2026-12-15T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.37,
-      "soil_moisture_pct": 97.9,
+      "spi_3m": 0.38,
+      "soil_moisture_pct": 98.1,
       "vhi": 52.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.3,
+      "spi_3m_delta": 0.31,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 67,
+      "spi_3m_percentile": 68,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 133.0,
-      "precip_sum_3m": 283.1,
+      "precip_sum_1m": 133.8,
+      "precip_sum_3m": 283.8,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,42 +53,42 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 17.306857142857144,
-          "low_flow_threshold": 7.376,
-          "min_value": 2.368
+          "current_value": 18.787,
+          "low_flow_threshold": 8.086,
+          "min_value": 2.608
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 4.998142857142858,
-          "low_flow_threshold": 1.423,
-          "min_value": 0.289
+          "current_value": 4.03,
+          "low_flow_threshold": 1.685,
+          "min_value": 0.301
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 2.9424285714285716,
-          "low_flow_threshold": 1.447,
-          "min_value": 0.387
+          "current_value": 3.454,
+          "low_flow_threshold": 1.66,
+          "min_value": 0.395
         }
       ]
     },
     {
       "region_id": 53,
       "region_name_de": "Freiberge",
-      "data_timestamp": "2026-12-14T00:00:00",
+      "data_timestamp": "2026-12-15T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.36,
-      "soil_moisture_pct": 95.0,
+      "spi_3m": 0.41,
+      "soil_moisture_pct": 95.4,
       "vhi": 50.0,
       "cdi_trend": -1,
-      "spi_3m_delta": 0.36,
+      "spi_3m_delta": 0.41,
       "vhi_delta": 0.0,
       "pct_critical": 0.11538461538461539,
-      "spi_3m_percentile": 67,
+      "spi_3m_percentile": 68,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -97,8 +97,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 192.5,
-      "precip_sum_3m": 354.0,
+      "precip_sum_1m": 198.0,
+      "precip_sum_3m": 359.5,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -121,9 +121,9 @@
         {
           "station_id": "2370",
           "station_name": "Le Noirmont, La Goule (2370)",
-          "current_value": 41.09871428571429,
-          "low_flow_threshold": 11.787,
-          "min_value": 1.205
+          "current_value": 66.536,
+          "low_flow_threshold": 12.421,
+          "min_value": 1.444
         }
       ]
     }
@@ -141,7 +141,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -154,8 +154,8 @@
   "cdi_min_dry": null,
   "cdi_max_dry": null,
   "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 162.8,
-  "mean_precip_sum_3m": 318.6,
+  "mean_precip_sum_1m": 165.9,
+  "mean_precip_sum_3m": 321.6,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
