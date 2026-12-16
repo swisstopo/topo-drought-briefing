@@ -2,17 +2,17 @@
   "canton_id": 21,
   "canton_name_de": "Ticino",
   "canton_name_fr": "Tessin",
-  "data_timestamp": "2026-12-15T00:00:00",
+  "data_timestamp": "2026-12-16T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 62,
       "region_name_de": "Westliches Tessin",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -1.07,
-      "soil_moisture_pct": 84.5,
+      "soil_moisture_pct": 84.4,
       "vhi": 29.0,
       "cdi_trend": 0,
       "spi_3m_delta": -0.1200000000000001,
@@ -20,7 +20,7 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 13,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -51,14 +51,14 @@
         {
           "station_id": "2244",
           "station_name": "Klusmatten (2244)",
-          "current_value": 0.18,
+          "current_value": 0.175,
           "low_flow_threshold": 0.188,
           "min_value": 0.131
         },
         {
           "station_id": "2605",
           "station_name": "Lavertezzo, Campiòi (2605)",
-          "current_value": 1.517,
+          "current_value": 1.5394999999999999,
           "low_flow_threshold": 1.938,
           "min_value": 0.877
         }
@@ -67,7 +67,7 @@
     {
       "region_id": 63,
       "region_name_de": "Nordtessin",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -1.11,
@@ -79,7 +79,7 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 13,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -110,7 +110,7 @@
         {
           "station_id": "2494",
           "station_name": "Pollegio, Campagna (2494)",
-          "current_value": 10.008,
+          "current_value": 9.382,
           "low_flow_threshold": 11.224,
           "min_value": 6.28
         }
@@ -119,11 +119,11 @@
     {
       "region_id": 64,
       "region_name_de": "Östliches Tessin",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -1.12,
-      "soil_moisture_pct": 79.5,
+      "soil_moisture_pct": 79.4,
       "vhi": 43.0,
       "cdi_trend": 0,
       "spi_3m_delta": -0.20000000000000007,
@@ -131,7 +131,7 @@
       "pct_critical": 0.0,
       "spi_3m_percentile": 12,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -162,7 +162,7 @@
         {
           "station_id": "2420",
           "station_name": "Lumino, Sassello (2420)",
-          "current_value": 5.612,
+          "current_value": 5.055999999999999,
           "low_flow_threshold": 6.106,
           "min_value": 2.768
         }
@@ -171,7 +171,7 @@
     {
       "region_id": 65,
       "region_name_de": "Sottoceneri",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.87,
@@ -183,7 +183,7 @@
       "pct_critical": 0.0,
       "spi_3m_percentile": 19,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -214,14 +214,14 @@
         {
           "station_id": "2321",
           "station_name": "Pregassona (2321)",
-          "current_value": 0.818,
+          "current_value": 0.8294999999999999,
           "low_flow_threshold": 0.943,
           "min_value": 0.553
         },
         {
           "station_id": "2349",
           "station_name": "Chiasso, Ponte di Polenta (2349)",
-          "current_value": 0.053,
+          "current_value": 0.0505,
           "low_flow_threshold": 0.135,
           "min_value": 0.027
         },
@@ -251,7 +251,7 @@
     "4": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 1.0,
     "missing_columns": [],
     "outlier_flags": [],

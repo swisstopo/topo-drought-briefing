@@ -2,17 +2,17 @@
   "canton_id": 12,
   "canton_name_de": "Basel-Stadt",
   "canton_name_fr": "Bâle-Ville",
-  "data_timestamp": "2026-12-15T00:00:00",
+  "data_timestamp": "2026-12-16T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.38,
-      "soil_moisture_pct": 98.1,
+      "soil_moisture_pct": 98.2,
       "vhi": 54.0,
       "cdi_trend": -1,
       "spi_3m_delta": 0.31,
@@ -20,7 +20,7 @@
       "pct_critical": 0.038461538461538464,
       "spi_3m_percentile": 68,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,21 +53,21 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 18.787,
+          "current_value": 17.625999999999998,
           "low_flow_threshold": 8.086,
           "min_value": 2.608
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 4.03,
+          "current_value": 3.622,
           "low_flow_threshold": 1.685,
           "min_value": 0.301
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 3.454,
+          "current_value": 3.16,
           "low_flow_threshold": 1.66,
           "min_value": 0.395
         }
@@ -87,7 +87,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"

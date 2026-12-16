@@ -2,17 +2,17 @@
   "canton_id": 13,
   "canton_name_de": "Basel-Landschaft",
   "canton_name_fr": "Bâle-Campagne",
-  "data_timestamp": "2026-12-15T00:00:00",
+  "data_timestamp": "2026-12-16T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.38,
-      "soil_moisture_pct": 98.1,
+      "soil_moisture_pct": 98.2,
       "vhi": 54.0,
       "cdi_trend": -1,
       "spi_3m_delta": 0.31,
@@ -20,7 +20,7 @@
       "pct_critical": 0.038461538461538464,
       "spi_3m_percentile": 68,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,21 +53,21 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 18.787,
+          "current_value": 17.625999999999998,
           "low_flow_threshold": 8.086,
           "min_value": 2.608
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 4.03,
+          "current_value": 3.622,
           "low_flow_threshold": 1.685,
           "min_value": 0.301
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 3.454,
+          "current_value": 3.16,
           "low_flow_threshold": 1.66,
           "min_value": 0.395
         }
@@ -76,7 +76,7 @@
     {
       "region_id": 32,
       "region_name_de": "Balsthal",
-      "data_timestamp": "2026-12-15T00:00:00",
+      "data_timestamp": "2026-12-16T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.29,
@@ -88,7 +88,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 65,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -121,14 +121,14 @@
         {
           "station_id": "2307",
           "station_name": "Sonceboz (2307)",
-          "current_value": 9.131,
+          "current_value": 8.295,
           "low_flow_threshold": 2.11,
           "min_value": 0.587
         },
         {
           "station_id": "2434",
           "station_name": "Olten, Hammermühle (2434)",
-          "current_value": 3.951,
+          "current_value": 3.58,
           "low_flow_threshold": 1.462,
           "min_value": 0.31
         }
@@ -148,7 +148,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
