@@ -2,13 +2,13 @@
   "canton_id": 2,
   "canton_name_de": "Bern",
   "canton_name_fr": "Berne",
-  "data_timestamp": "2026-12-16T00:00:00",
+  "data_timestamp": "2026-12-17T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 33,
       "region_name_de": "Unteres Emmental",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.08,
@@ -20,7 +20,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 55,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,7 +53,7 @@
         {
           "station_id": "2500",
           "station_name": "Ittigen (2500)",
-          "current_value": 0.6475,
+          "current_value": 0.6336666666666667,
           "low_flow_threshold": 0.605,
           "min_value": 0.382
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 34,
       "region_name_de": "Berner Mittelland",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.16,
@@ -74,7 +74,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 60,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -107,14 +107,14 @@
         {
           "station_id": "2159",
           "station_name": "Belp, Mülimatt (2159)",
-          "current_value": 2.206,
+          "current_value": 2.0389999999999997,
           "low_flow_threshold": 1.162,
           "min_value": 0.611
         },
         {
           "station_id": "2179",
           "station_name": "Thörishaus, Sensematt (2179)",
-          "current_value": 7.154999999999999,
+          "current_value": 6.503666666666667,
           "low_flow_threshold": 3.244,
           "min_value": 1.724
         }
@@ -123,7 +123,7 @@
     {
       "region_id": 35,
       "region_name_de": "Westliches Berner Oberland",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.53,
@@ -135,7 +135,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 75,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -168,14 +168,14 @@
         {
           "station_id": "2151",
           "station_name": "Oberwil (2151)",
-          "current_value": 8.175,
+          "current_value": 8.051333333333334,
           "low_flow_threshold": 3.981,
           "min_value": 2.632
         },
         {
           "station_id": "2646",
           "station_name": "Emdthal (2646)",
-          "current_value": 9.923,
+          "current_value": 10.301,
           "low_flow_threshold": 6.056,
           "min_value": 4.341
         }
@@ -184,7 +184,7 @@
     {
       "region_id": 37,
       "region_name_de": "Oberaargau",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": 0.21,
@@ -196,7 +196,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 60,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -229,14 +229,14 @@
         {
           "station_id": "2450",
           "station_name": "Zofingen (2450)",
-          "current_value": 2.8795,
+          "current_value": 2.7336666666666667,
           "low_flow_threshold": 3.262,
           "min_value": 1.496
         },
         {
           "station_id": "2471",
           "station_name": "Murgenthal, Walliswil (2471)",
-          "current_value": 2.1805,
+          "current_value": 2.090333333333333,
           "low_flow_threshold": 2.217,
           "min_value": 1.078
         }
@@ -245,7 +245,7 @@
     {
       "region_id": 38,
       "region_name_de": "Oberes Emmental",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.48,
@@ -257,7 +257,7 @@
       "pct_critical": 0.1346153846153846,
       "spi_3m_percentile": 69,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -290,7 +290,7 @@
         {
           "station_id": "2070",
           "station_name": "Emmenmatt, nur Hauptstation (2070)",
-          "current_value": 10.8815,
+          "current_value": 9.484333333333334,
           "low_flow_threshold": 3.218,
           "min_value": 0.737
         }
@@ -299,7 +299,7 @@
     {
       "region_id": 41,
       "region_name_de": "Östliches Berner Oberland",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": -0.16,
@@ -311,7 +311,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 43,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -344,14 +344,14 @@
         {
           "station_id": "2019",
           "station_name": "Brienzwiler (2019)",
-          "current_value": 12.971,
+          "current_value": 13.299666666666667,
           "low_flow_threshold": 13.337,
           "min_value": 6.254
         },
         {
           "station_id": "2109",
           "station_name": "Gsteig (2109)",
-          "current_value": 4.2330000000000005,
+          "current_value": 4.459333333333333,
           "low_flow_threshold": 3.387,
           "min_value": 2.141
         }
@@ -372,7 +372,7 @@
     "1": 6
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"

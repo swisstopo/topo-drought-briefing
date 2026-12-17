@@ -2,13 +2,13 @@
   "canton_id": 18,
   "canton_name_de": "Graubünden",
   "canton_name_fr": "Grisons",
-  "data_timestamp": "2026-12-16T00:00:00",
+  "data_timestamp": "2026-12-17T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 46,
       "region_name_de": "Surselva",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.98,
@@ -20,7 +20,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 15,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,7 +53,7 @@
         {
           "station_id": "2033",
           "station_name": "Ilanz (2033)",
-          "current_value": 12.943999999999999,
+          "current_value": 14.434333333333333,
           "low_flow_threshold": 14.532,
           "min_value": 5.59
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 49,
       "region_name_de": "nördliches Mittelbünden",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -1.05,
@@ -74,7 +74,7 @@
       "pct_critical": 0.038461538461538464,
       "spi_3m_percentile": 15,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -91,23 +91,23 @@
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 1,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 2,
+      "soil_moisture_index_forecast": 1,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": -1,
+      "soil_moisture_deficit_delta": -2,
       "vhi_index": 2,
       "discharge": {
         "n_total": 1,
         "n_low": 1,
-        "n_very_low": 1,
+        "n_very_low": 0,
         "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2498",
           "station_name": "Castrisch (2498)",
-          "current_value": 2.193,
+          "current_value": 2.2593333333333336,
           "low_flow_threshold": 2.912,
           "min_value": 1.024
         }
@@ -116,7 +116,7 @@
     {
       "region_id": 50,
       "region_name_de": "südliches Mittelbünden",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": -1.18,
@@ -128,7 +128,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 10,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -161,14 +161,14 @@
         {
           "station_id": "2141",
           "station_name": "Tiefencastel (2141)",
-          "current_value": 5.2395,
+          "current_value": 5.419999999999999,
           "low_flow_threshold": 6.567,
           "min_value": 5.346
         },
         {
           "station_id": "2355",
           "station_name": "Davos, Frauenkirch (2355)",
-          "current_value": 1.444,
+          "current_value": 1.447,
           "low_flow_threshold": 1.814,
           "min_value": 1.384
         }
@@ -177,7 +177,7 @@
     {
       "region_id": 52,
       "region_name_de": "Prättigau",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -0.32,
@@ -189,7 +189,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 36,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -222,7 +222,7 @@
         {
           "station_id": "2150",
           "station_name": "Felsenbach (2150)",
-          "current_value": 8.4795,
+          "current_value": 9.048666666666668,
           "low_flow_threshold": 7.05,
           "min_value": 4.182
         }
@@ -231,7 +231,7 @@
     {
       "region_id": 63,
       "region_name_de": "Nordtessin",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -1.11,
@@ -243,7 +243,7 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 13,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -274,7 +274,7 @@
         {
           "station_id": "2494",
           "station_name": "Pollegio, Campagna (2494)",
-          "current_value": 9.382,
+          "current_value": 9.794333333333332,
           "low_flow_threshold": 11.224,
           "min_value": 6.28
         }
@@ -283,7 +283,7 @@
     {
       "region_id": 64,
       "region_name_de": "Östliches Tessin",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -1.12,
@@ -295,7 +295,7 @@
       "pct_critical": 0.0,
       "spi_3m_percentile": 12,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -326,7 +326,7 @@
         {
           "station_id": "2420",
           "station_name": "Lumino, Sassello (2420)",
-          "current_value": 5.055999999999999,
+          "current_value": 5.804666666666667,
           "low_flow_threshold": 6.106,
           "min_value": 2.768
         }
@@ -335,7 +335,7 @@
     {
       "region_id": 66,
       "region_name_de": "Bündner Südtäler",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 3,
       "spi_3m": -1.05,
@@ -347,7 +347,7 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 15,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 1.0,
         "missing_columns": [],
         "outlier_flags": [],
@@ -378,14 +378,14 @@
         {
           "station_id": "0078",
           "station_name": "Le Prese (0078)",
-          "current_value": 3.2024999999999997,
+          "current_value": 3.5306666666666664,
           "low_flow_threshold": 2.459,
           "min_value": 1.24
         },
         {
           "station_id": "2617",
           "station_name": "Müstair (2617)",
-          "current_value": 1.1075,
+          "current_value": 1.1053333333333333,
           "low_flow_threshold": 1.283,
           "min_value": 0.897
         }
@@ -394,7 +394,7 @@
     {
       "region_id": 67,
       "region_name_de": "Oberengadin",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -1.06,
@@ -406,7 +406,7 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 14,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -439,28 +439,28 @@
         {
           "station_id": "2105",
           "station_name": "St. Moritzbad (2105)",
-          "current_value": 1.1425,
+          "current_value": 1.1503333333333334,
           "low_flow_threshold": 1.288,
           "min_value": 0.737
         },
         {
           "station_id": "2256",
           "station_name": "Pontresina (2256)",
-          "current_value": 1.0945,
+          "current_value": 2.0926666666666667,
           "low_flow_threshold": 0.287,
           "min_value": 0.056
         },
         {
           "station_id": "2262",
           "station_name": "Pontresina (2262)",
-          "current_value": 0.7595000000000001,
+          "current_value": 0.7543333333333333,
           "low_flow_threshold": 0.564,
           "min_value": 0.322
         },
         {
           "station_id": "2263",
           "station_name": "La Punt-Chamues-ch (2263)",
-          "current_value": 0.754,
+          "current_value": 0.753,
           "low_flow_threshold": 0.804,
           "min_value": 0.678
         }
@@ -469,7 +469,7 @@
     {
       "region_id": 68,
       "region_name_de": "Unterengadin",
-      "data_timestamp": "2026-12-16T00:00:00",
+      "data_timestamp": "2026-12-17T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": -0.58,
@@ -481,7 +481,7 @@
       "pct_critical": 0.019230769230769232,
       "spi_3m_percentile": 27,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -514,14 +514,14 @@
         {
           "station_id": "2304",
           "station_name": "Zernez, Punt la Drossa (2304)",
-          "current_value": 0.395,
+          "current_value": 0.3960000000000001,
           "low_flow_threshold": 0.48,
           "min_value": 0.354
         },
         {
           "station_id": "2319",
           "station_name": "Zernez (2319)",
-          "current_value": 0.1905,
+          "current_value": 0.19099999999999998,
           "low_flow_threshold": 0.209,
           "min_value": 0.151
         }
@@ -547,7 +547,7 @@
     "2": 4
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9333333333333333,
     "missing_columns": [
       "vhi"
@@ -559,7 +559,7 @@
   "n_regions_dry": 9,
   "cdi_min_dry": 2,
   "cdi_max_dry": 4,
-  "cdi_situation_delta": -7,
+  "cdi_situation_delta": -8,
   "mean_precip_sum_1m": 65.5,
   "mean_precip_sum_3m": 187.3,
   "precip_index_min": 1,
@@ -571,7 +571,7 @@
   "discharge": {
     "n_total": 15,
     "n_low": 11,
-    "n_very_low": 1,
+    "n_very_low": 0,
     "pct_low": 73
   }
 }
