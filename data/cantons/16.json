@@ -2,25 +2,25 @@
   "canton_id": 16,
   "canton_name_de": "Appenzell Innerrhoden",
   "canton_name_fr": "Appenzell Rhodes-Intérieures",
-  "data_timestamp": "2026-12-21T00:00:00",
+  "data_timestamp": "2026-12-22T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-21T00:00:00",
+      "data_timestamp": "2026-12-22T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.37,
-      "soil_moisture_pct": 97.3,
+      "spi_3m": 0.29,
+      "soil_moisture_pct": 97.5,
       "vhi": null,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.16999999999999998,
+      "spi_3m_delta": 0.08999999999999997,
       "vhi_delta": 0.0,
       "pct_critical": 0.25,
-      "spi_3m_percentile": 65,
+      "spi_3m_percentile": 62,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 126.8,
-      "precip_sum_3m": 344.5,
+      "precip_sum_1m": 118.8,
+      "precip_sum_3m": 336.5,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,28 +53,28 @@
         {
           "station_id": "2181",
           "station_name": "Halden (2181)",
-          "current_value": 35.61157142857143,
-          "low_flow_threshold": 11.879,
-          "min_value": 4.044
+          "current_value": 21.054,
+          "low_flow_threshold": 13.255,
+          "min_value": 3.934
         }
       ]
     },
     {
       "region_id": 51,
       "region_name_de": "Rheintal",
-      "data_timestamp": "2026-12-21T00:00:00",
+      "data_timestamp": "2026-12-22T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.26,
-      "soil_moisture_pct": 98.3,
+      "spi_3m": 0.28,
+      "soil_moisture_pct": 98.4,
       "vhi": null,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.18,
+      "spi_3m_delta": 0.2,
       "vhi_delta": 0.0,
       "pct_critical": 0.23076923076923078,
-      "spi_3m_percentile": 60,
+      "spi_3m_percentile": 61,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -83,8 +83,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 130.3,
-      "precip_sum_3m": 294.7,
+      "precip_sum_1m": 131.6,
+      "precip_sum_3m": 296.1,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -107,23 +107,23 @@
         {
           "station_id": "2139",
           "station_name": "St. Margrethen (2139)",
-          "current_value": 9.755428571428572,
-          "low_flow_threshold": 6.602,
-          "min_value": 4.034
+          "current_value": 8.77,
+          "low_flow_threshold": 6.697,
+          "min_value": 4.002
         },
         {
           "station_id": "2187",
           "station_name": "Salez (2187)",
-          "current_value": 5.700428571428572,
-          "low_flow_threshold": 4.233,
+          "current_value": 5.134,
+          "low_flow_threshold": 4.235,
           "min_value": 2.89
         },
         {
           "station_id": "2410",
           "station_name": "Ruggell (2410)",
-          "current_value": 3.0092857142857143,
-          "low_flow_threshold": 2.81,
-          "min_value": 1.501
+          "current_value": 3.276,
+          "low_flow_threshold": 2.67,
+          "min_value": 1.493
         }
       ]
     }
@@ -141,7 +141,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -154,8 +154,8 @@
   "cdi_min_dry": null,
   "cdi_max_dry": null,
   "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 128.6,
-  "mean_precip_sum_3m": 319.6,
+  "mean_precip_sum_1m": 125.2,
+  "mean_precip_sum_3m": 316.3,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,

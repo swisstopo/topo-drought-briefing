@@ -2,25 +2,25 @@
   "canton_id": 13,
   "canton_name_de": "Basel-Landschaft",
   "canton_name_fr": "Bâle-Campagne",
-  "data_timestamp": "2026-12-21T00:00:00",
+  "data_timestamp": "2026-12-22T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 31,
       "region_name_de": "östlicher Jura",
-      "data_timestamp": "2026-12-21T00:00:00",
+      "data_timestamp": "2026-12-22T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.59,
-      "soil_moisture_pct": 97.9,
+      "spi_3m": 0.56,
+      "soil_moisture_pct": 97.8,
       "vhi": 73.0,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.20999999999999996,
+      "spi_3m_delta": 0.18000000000000005,
       "vhi_delta": 0.0,
       "pct_critical": 0.038461538461538464,
-      "spi_3m_percentile": 76,
+      "spi_3m_percentile": 75,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 110.8,
-      "precip_sum_3m": 304.7,
+      "precip_sum_1m": 108.1,
+      "precip_sum_3m": 302.0,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,42 +53,42 @@
         {
           "station_id": "2106",
           "station_name": "Münchenstein, Hofmatt (2106)",
-          "current_value": 16.56742857142857,
-          "low_flow_threshold": 8.086,
-          "min_value": 2.608
+          "current_value": 23.877,
+          "low_flow_threshold": 8.892,
+          "min_value": 2.496
         },
         {
           "station_id": "2202",
           "station_name": "Liestal (2202)",
-          "current_value": 3.226857142857143,
-          "low_flow_threshold": 1.685,
-          "min_value": 0.301
+          "current_value": 3.698,
+          "low_flow_threshold": 1.854,
+          "min_value": 0.36
         },
         {
           "station_id": "2485",
           "station_name": "Boncourt, Frontière (2485)",
-          "current_value": 2.6792857142857143,
-          "low_flow_threshold": 1.66,
-          "min_value": 0.395
+          "current_value": 3.283,
+          "low_flow_threshold": 1.829,
+          "min_value": 0.348
         }
       ]
     },
     {
       "region_id": 32,
       "region_name_de": "Balsthal",
-      "data_timestamp": "2026-12-21T00:00:00",
+      "data_timestamp": "2026-12-22T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.49,
+      "spi_3m": 0.46,
       "soil_moisture_pct": 100.0,
       "vhi": null,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.2,
+      "spi_3m_delta": 0.17000000000000004,
       "vhi_delta": 0.0,
       "pct_critical": 0.057692307692307696,
-      "spi_3m_percentile": 74,
+      "spi_3m_percentile": 73,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -97,8 +97,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 133.4,
-      "precip_sum_3m": 350.6,
+      "precip_sum_1m": 130.5,
+      "precip_sum_3m": 347.7,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -121,16 +121,16 @@
         {
           "station_id": "2307",
           "station_name": "Sonceboz (2307)",
-          "current_value": 7.359285714285714,
-          "low_flow_threshold": 2.11,
-          "min_value": 0.587
+          "current_value": 8.718,
+          "low_flow_threshold": 2.369,
+          "min_value": 0.628
         },
         {
           "station_id": "2434",
           "station_name": "Olten, Hammermühle (2434)",
-          "current_value": 3.042428571428571,
-          "low_flow_threshold": 1.462,
-          "min_value": 0.31
+          "current_value": 3.664,
+          "low_flow_threshold": 1.642,
+          "min_value": 0.409
         }
       ]
     }
@@ -148,7 +148,7 @@
     "1": 2
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -161,8 +161,8 @@
   "cdi_min_dry": null,
   "cdi_max_dry": null,
   "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 122.1,
-  "mean_precip_sum_3m": 327.6,
+  "mean_precip_sum_1m": 119.3,
+  "mean_precip_sum_3m": 324.9,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
