@@ -2,13 +2,13 @@
   "canton_id": 6,
   "canton_name_de": "Obwalden",
   "canton_name_fr": "Obwald",
-  "data_timestamp": "2026-12-22T00:00:00",
+  "data_timestamp": "2026-12-23T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 40,
       "region_name_de": "westliche Zentralschweiz",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.26,
@@ -20,7 +20,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 60,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -53,28 +53,28 @@
         {
           "station_id": "2102",
           "station_name": "Sarnen (2102)",
-          "current_value": 8.34,
+          "current_value": 8.437999999999999,
           "low_flow_threshold": 6.026,
           "min_value": 2.555
         },
         {
           "station_id": "2436",
           "station_name": "Alpnach, Chilch Erli (2436)",
-          "current_value": 0.193,
+          "current_value": 0.1785,
           "low_flow_threshold": 0.139,
           "min_value": 0.025
         },
         {
           "station_id": "2481",
           "station_name": "Buochs, Flugplatz (2481)",
-          "current_value": 3.483,
+          "current_value": 3.429,
           "low_flow_threshold": 3.574,
           "min_value": 1.353
         },
         {
           "station_id": "2634",
           "station_name": "Emmen (2634)",
-          "current_value": 7.894,
+          "current_value": 7.6565,
           "low_flow_threshold": 5.408,
           "min_value": 2.121
         }
@@ -94,7 +94,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"

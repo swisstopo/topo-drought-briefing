@@ -2,13 +2,13 @@
   "canton_id": 2,
   "canton_name_de": "Bern",
   "canton_name_fr": "Berne",
-  "data_timestamp": "2026-12-22T00:00:00",
+  "data_timestamp": "2026-12-23T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 33,
       "region_name_de": "Unteres Emmental",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.27,
@@ -20,7 +20,7 @@
       "pct_critical": 0.07692307692307693,
       "spi_3m_percentile": 63,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -45,15 +45,15 @@
       "vhi_index": 1,
       "discharge": {
         "n_total": 1,
-        "n_low": 0,
+        "n_low": 1,
         "n_very_low": 0,
-        "pct_low": 0
+        "pct_low": 100
       },
       "hydro_stations": [
         {
           "station_id": "2500",
           "station_name": "Ittigen (2500)",
-          "current_value": 0.659,
+          "current_value": 0.627,
           "low_flow_threshold": 0.639,
           "min_value": 0.382
         }
@@ -62,7 +62,7 @@
     {
       "region_id": 34,
       "region_name_de": "Berner Mittelland",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.36,
@@ -74,7 +74,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -107,14 +107,14 @@
         {
           "station_id": "2159",
           "station_name": "Belp, Mülimatt (2159)",
-          "current_value": 2.047,
+          "current_value": 1.8845,
           "low_flow_threshold": 1.204,
           "min_value": 0.693
         },
         {
           "station_id": "2179",
           "station_name": "Thörishaus, Sensematt (2179)",
-          "current_value": 6.357,
+          "current_value": 5.689,
           "low_flow_threshold": 3.319,
           "min_value": 1.724
         }
@@ -123,7 +123,7 @@
     {
       "region_id": 35,
       "region_name_de": "Westliches Berner Oberland",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.49,
@@ -135,7 +135,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 74,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -168,14 +168,14 @@
         {
           "station_id": "2151",
           "station_name": "Oberwil (2151)",
-          "current_value": 6.746,
+          "current_value": 6.433,
           "low_flow_threshold": 3.95,
           "min_value": 2.217
         },
         {
           "station_id": "2646",
           "station_name": "Emdthal (2646)",
-          "current_value": 8.328,
+          "current_value": 7.97,
           "low_flow_threshold": 6.086,
           "min_value": 4.341
         }
@@ -184,7 +184,7 @@
     {
       "region_id": 37,
       "region_name_de": "Oberaargau",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 4,
       "spi_3m": 0.31,
@@ -196,7 +196,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 64,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -229,14 +229,14 @@
         {
           "station_id": "2450",
           "station_name": "Zofingen (2450)",
-          "current_value": 2.706,
+          "current_value": 2.5595,
           "low_flow_threshold": 3.398,
           "min_value": 1.756
         },
         {
           "station_id": "2471",
           "station_name": "Murgenthal, Walliswil (2471)",
-          "current_value": 2.311,
+          "current_value": 2.1665,
           "low_flow_threshold": 2.393,
           "min_value": 1.474
         }
@@ -245,7 +245,7 @@
     {
       "region_id": 38,
       "region_name_de": "Oberes Emmental",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.52,
@@ -257,7 +257,7 @@
       "pct_critical": 0.1346153846153846,
       "spi_3m_percentile": 70,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -290,7 +290,7 @@
         {
           "station_id": "2070",
           "station_name": "Emmenmatt, nur Hauptstation (2070)",
-          "current_value": 4.96,
+          "current_value": 4.683,
           "low_flow_threshold": 3.594,
           "min_value": 1.243
         }
@@ -299,7 +299,7 @@
     {
       "region_id": 41,
       "region_name_de": "Östliches Berner Oberland",
-      "data_timestamp": "2026-12-22T00:00:00",
+      "data_timestamp": "2026-12-23T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": -0.17,
@@ -311,7 +311,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 43,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -344,14 +344,14 @@
         {
           "station_id": "2019",
           "station_name": "Brienzwiler (2019)",
-          "current_value": 11.989,
+          "current_value": 11.831499999999998,
           "low_flow_threshold": 11.403,
           "min_value": 5.516
         },
         {
           "station_id": "2109",
           "station_name": "Gsteig (2109)",
-          "current_value": 3.926,
+          "current_value": 3.7415000000000003,
           "low_flow_threshold": 3.281,
           "min_value": 1.901
         }
@@ -373,7 +373,7 @@
     "3": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -396,8 +396,8 @@
   "max_vhi_index": 1,
   "discharge": {
     "n_total": 10,
-    "n_low": 2,
+    "n_low": 3,
     "n_very_low": 0,
-    "pct_low": 20
+    "pct_low": 30
   }
 }
