@@ -2,25 +2,25 @@
   "canton_id": 20,
   "canton_name_de": "Thurgau",
   "canton_name_fr": "Thurgovie",
-  "data_timestamp": "2026-12-27T00:00:00",
+  "data_timestamp": "2026-12-28T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-27T00:00:00",
+      "data_timestamp": "2026-12-28T00:00:00",
       "source": "api",
       "cdi": 1,
-      "spi_3m": 0.4,
-      "soil_moisture_pct": 96.4,
+      "spi_3m": 0.61,
+      "soil_moisture_pct": 96.5,
       "vhi": 44.0,
       "cdi_trend": 0,
-      "spi_3m_delta": 0.08000000000000002,
+      "spi_3m_delta": 0.20999999999999996,
       "vhi_delta": 0.0,
       "pct_critical": 0.15384615384615385,
-      "spi_3m_percentile": 64,
+      "spi_3m_percentile": 73,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -29,8 +29,8 @@
         "is_stale": false,
         "overall": "warning"
       },
-      "precip_sum_1m": 66.7,
-      "precip_sum_3m": 246.2,
+      "precip_sum_1m": 61.2,
+      "precip_sum_3m": 262.2,
       "precip_1m_index": 1,
       "soil_moisture_index": 1,
       "hydro_index": 1,
@@ -53,21 +53,21 @@
         {
           "station_id": "2132",
           "station_name": "Neftenbach (2132)",
-          "current_value": 3.7505,
+          "current_value": 4.007285714285715,
           "low_flow_threshold": 3.634,
           "min_value": 1.429
         },
         {
           "station_id": "2312",
           "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.34733333333333327,
+          "current_value": 0.3995714285714285,
           "low_flow_threshold": 0.329,
           "min_value": 0.136
         },
         {
           "station_id": "2386",
           "station_name": "Frauenfeld (2386)",
-          "current_value": 1.6868333333333334,
+          "current_value": 1.8374285714285716,
           "low_flow_threshold": 2.157,
           "min_value": 0.68
         }
@@ -87,7 +87,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -100,8 +100,8 @@
   "cdi_min_dry": null,
   "cdi_max_dry": null,
   "cdi_situation_delta": 0,
-  "mean_precip_sum_1m": 66.7,
-  "mean_precip_sum_3m": 246.2,
+  "mean_precip_sum_1m": 61.2,
+  "mean_precip_sum_3m": 262.2,
   "precip_index_min": 1,
   "precip_index_max": 1,
   "n_regions_with_precip_deficit": 0,
