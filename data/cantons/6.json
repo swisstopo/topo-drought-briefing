@@ -2,13 +2,13 @@
   "canton_id": 6,
   "canton_name_de": "Obwalden",
   "canton_name_fr": "Obwald",
-  "data_timestamp": "2026-12-30T00:00:00",
+  "data_timestamp": "2026-12-31T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 40,
       "region_name_de": "westliche Zentralschweiz",
-      "data_timestamp": "2026-12-30T00:00:00",
+      "data_timestamp": "2026-12-31T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.43,
@@ -20,7 +20,7 @@
       "pct_critical": 0.09615384615384616,
       "spi_3m_percentile": 67,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -45,36 +45,36 @@
       "vhi_index": 2,
       "discharge": {
         "n_total": 4,
-        "n_low": 1,
+        "n_low": 0,
         "n_very_low": 0,
-        "pct_low": 25
+        "pct_low": 0
       },
       "hydro_stations": [
         {
           "station_id": "2102",
           "station_name": "Sarnen (2102)",
-          "current_value": 6.8765,
+          "current_value": 6.693666666666668,
           "low_flow_threshold": 6.109,
           "min_value": 2.555
         },
         {
           "station_id": "2436",
           "station_name": "Alpnach, Chilch Erli (2436)",
-          "current_value": 0.22699999999999998,
+          "current_value": 0.20966666666666667,
           "low_flow_threshold": 0.14,
           "min_value": 0.025
         },
         {
           "station_id": "2481",
           "station_name": "Buochs, Flugplatz (2481)",
-          "current_value": 3.487,
+          "current_value": 3.6956666666666664,
           "low_flow_threshold": 3.541,
           "min_value": 1.243
         },
         {
           "station_id": "2634",
           "station_name": "Emmen (2634)",
-          "current_value": 8.1125,
+          "current_value": 7.6706666666666665,
           "low_flow_threshold": 5.467,
           "min_value": 2.121
         }
@@ -94,7 +94,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -117,8 +117,8 @@
   "max_vhi_index": 2,
   "discharge": {
     "n_total": 4,
-    "n_low": 1,
+    "n_low": 0,
     "n_very_low": 0,
-    "pct_low": 25
+    "pct_low": 0
   }
 }
