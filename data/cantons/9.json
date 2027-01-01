@@ -2,13 +2,13 @@
   "canton_id": 9,
   "canton_name_de": "Zug",
   "canton_name_fr": "Zoug",
-  "data_timestamp": "2026-12-31T00:00:00",
+  "data_timestamp": "2027-01-01T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 39,
       "region_name_de": "Freiamt",
-      "data_timestamp": "2026-12-31T00:00:00",
+      "data_timestamp": "2027-01-01T00:00:00",
       "source": "api",
       "cdi": 2,
       "spi_3m": 0.52,
@@ -20,7 +20,7 @@
       "pct_critical": 0.057692307692307696,
       "spi_3m_percentile": 70,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -37,41 +37,19 @@
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 2,
+      "cdi_forecast_week2": 3,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 2,
+      "soil_moisture_index_forecast": 3,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 1,
+      "soil_moisture_deficit_delta": 2,
       "vhi_index": 1,
       "discharge": {
-        "n_total": 3,
-        "n_low": 2,
+        "n_total": 0,
+        "n_low": 0,
         "n_very_low": 0,
-        "pct_low": 67
+        "pct_low": 0
       },
-      "hydro_stations": [
-        {
-          "station_id": "2416",
-          "station_name": "Hitzkirch, Richensee (2416)",
-          "current_value": 0.4563333333333333,
-          "low_flow_threshold": 0.864,
-          "min_value": 0.281
-        },
-        {
-          "station_id": "2417",
-          "station_name": "Oberkirch (2417)",
-          "current_value": 0.36566666666666664,
-          "low_flow_threshold": 0.589,
-          "min_value": 0.29
-        },
-        {
-          "station_id": "ZH572",
-          "station_name": "Dietikon (ZH572)",
-          "current_value": 0.7763333333333334,
-          "low_flow_threshold": 0.643,
-          "min_value": 0.238
-        }
-      ]
+      "hydro_stations": []
     }
   ],
   "max_warnlevel": 1,
@@ -87,7 +65,7 @@
     "2": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -99,7 +77,7 @@
   "n_regions_dry": 1,
   "cdi_min_dry": 2,
   "cdi_max_dry": 2,
-  "cdi_situation_delta": 0,
+  "cdi_situation_delta": 1,
   "mean_precip_sum_1m": 63.4,
   "mean_precip_sum_3m": 267.4,
   "precip_index_min": 1,
@@ -109,9 +87,9 @@
   "n_regions_with_vhi_stress": 0,
   "max_vhi_index": 1,
   "discharge": {
-    "n_total": 3,
-    "n_low": 2,
+    "n_total": 0,
+    "n_low": 0,
     "n_very_low": 0,
-    "pct_low": 67
+    "pct_low": 0
   }
 }

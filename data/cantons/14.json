@@ -2,13 +2,13 @@
   "canton_id": 14,
   "canton_name_de": "Schaffhausen",
   "canton_name_fr": "Schaffhouse",
-  "data_timestamp": "2026-12-31T00:00:00",
+  "data_timestamp": "2027-01-01T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 42,
       "region_name_de": "östliches Mittelland",
-      "data_timestamp": "2026-12-31T00:00:00",
+      "data_timestamp": "2027-01-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.58,
@@ -20,7 +20,7 @@
       "pct_critical": 0.15384615384615385,
       "spi_3m_percentile": 72,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -37,41 +37,19 @@
       "warnlevel": 1,
       "warnlevel_info_de": "Keine oder geringe Gefahr",
       "warnlevel_info_fr": "Aucun ou faible danger",
-      "cdi_forecast_week2": 1,
+      "cdi_forecast_week2": 2,
       "precip_1m_index_forecast": 1,
-      "soil_moisture_index_forecast": 1,
+      "soil_moisture_index_forecast": 2,
       "precip_deficit_delta": 0,
-      "soil_moisture_deficit_delta": 0,
+      "soil_moisture_deficit_delta": 1,
       "vhi_index": 1,
       "discharge": {
-        "n_total": 3,
+        "n_total": 0,
         "n_low": 0,
         "n_very_low": 0,
         "pct_low": 0
       },
-      "hydro_stations": [
-        {
-          "station_id": "2132",
-          "station_name": "Neftenbach (2132)",
-          "current_value": 5.131333333333334,
-          "low_flow_threshold": 4.092,
-          "min_value": 1.429
-        },
-        {
-          "station_id": "2312",
-          "station_name": "Salmsach, Hungerbühl (2312)",
-          "current_value": 0.5690000000000001,
-          "low_flow_threshold": 0.347,
-          "min_value": 0.136
-        },
-        {
-          "station_id": "2386",
-          "station_name": "Frauenfeld (2386)",
-          "current_value": 2.391666666666666,
-          "low_flow_threshold": 2.322,
-          "min_value": 0.68
-        }
-      ]
+      "hydro_stations": []
     }
   ],
   "max_warnlevel": 1,
@@ -87,7 +65,7 @@
     "1": 1
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -99,7 +77,7 @@
   "n_regions_dry": 0,
   "cdi_min_dry": null,
   "cdi_max_dry": null,
-  "cdi_situation_delta": 0,
+  "cdi_situation_delta": 1,
   "mean_precip_sum_1m": 59.1,
   "mean_precip_sum_3m": 260.1,
   "precip_index_min": 1,
@@ -109,7 +87,7 @@
   "n_regions_with_vhi_stress": 0,
   "max_vhi_index": 1,
   "discharge": {
-    "n_total": 3,
+    "n_total": 0,
     "n_low": 0,
     "n_very_low": 0,
     "pct_low": 0

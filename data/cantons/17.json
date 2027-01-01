@@ -2,13 +2,13 @@
   "canton_id": 17,
   "canton_name_de": "St. Gallen",
   "canton_name_fr": "Saint-Gall",
-  "data_timestamp": "2026-12-31T00:00:00",
+  "data_timestamp": "2027-01-01T00:00:00",
   "source": "api",
   "regions": [
     {
       "region_id": 43,
       "region_name_de": "Zürichseebecken",
-      "data_timestamp": "2026-12-31T00:00:00",
+      "data_timestamp": "2027-01-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.4,
@@ -20,7 +20,7 @@
       "pct_critical": 0.23076923076923078,
       "spi_3m_percentile": 65,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -44,25 +44,17 @@
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
-        "n_total": 1,
+        "n_total": 0,
         "n_low": 0,
         "n_very_low": 0,
         "pct_low": 0
       },
-      "hydro_stations": [
-        {
-          "station_id": "ZH582",
-          "station_name": "Rüti (ZH582)",
-          "current_value": 1.641,
-          "low_flow_threshold": 1.171,
-          "min_value": 0.42
-        }
-      ]
+      "hydro_stations": []
     },
     {
       "region_id": 47,
       "region_name_de": "Alpstein",
-      "data_timestamp": "2026-12-31T00:00:00",
+      "data_timestamp": "2027-01-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.6,
@@ -74,7 +66,7 @@
       "pct_critical": 0.25,
       "spi_3m_percentile": 73,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -98,25 +90,17 @@
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
-        "n_total": 1,
+        "n_total": 0,
         "n_low": 0,
         "n_very_low": 0,
         "pct_low": 0
       },
-      "hydro_stations": [
-        {
-          "station_id": "2181",
-          "station_name": "Halden (2181)",
-          "current_value": 31.99133333333333,
-          "low_flow_threshold": 13.771,
-          "min_value": 3.934
-        }
-      ]
+      "hydro_stations": []
     },
     {
       "region_id": 48,
       "region_name_de": "Glarner Alpen",
-      "data_timestamp": "2026-12-31T00:00:00",
+      "data_timestamp": "2027-01-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.3,
@@ -128,7 +112,7 @@
       "pct_critical": 0.11538461538461539,
       "spi_3m_percentile": 62,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -152,25 +136,17 @@
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
-        "n_total": 1,
+        "n_total": 0,
         "n_low": 0,
         "n_very_low": 0,
         "pct_low": 0
       },
-      "hydro_stations": [
-        {
-          "station_id": "2104",
-          "station_name": "Weesen, Biäsche (2104)",
-          "current_value": 29.209333333333333,
-          "low_flow_threshold": 21.747,
-          "min_value": 13.696
-        }
-      ]
+      "hydro_stations": []
     },
     {
       "region_id": 51,
       "region_name_de": "Rheintal",
-      "data_timestamp": "2026-12-31T00:00:00",
+      "data_timestamp": "2027-01-01T00:00:00",
       "source": "api",
       "cdi": 1,
       "spi_3m": 0.64,
@@ -182,7 +158,7 @@
       "pct_critical": 0.23076923076923078,
       "spi_3m_percentile": 74,
       "quality": {
-        "data_age_days": 1,
+        "data_age_days": 0,
         "coverage_pct": 0.9,
         "missing_columns": [
           "vhi"
@@ -206,34 +182,12 @@
       "soil_moisture_deficit_delta": 0,
       "vhi_index": 1,
       "discharge": {
-        "n_total": 3,
+        "n_total": 0,
         "n_low": 0,
         "n_very_low": 0,
         "pct_low": 0
       },
-      "hydro_stations": [
-        {
-          "station_id": "2139",
-          "station_name": "St. Margrethen (2139)",
-          "current_value": 8.785666666666666,
-          "low_flow_threshold": 6.707,
-          "min_value": 4.002
-        },
-        {
-          "station_id": "2187",
-          "station_name": "Salez (2187)",
-          "current_value": 4.467,
-          "low_flow_threshold": 4.295,
-          "min_value": 2.89
-        },
-        {
-          "station_id": "2410",
-          "station_name": "Ruggell (2410)",
-          "current_value": 3.081,
-          "low_flow_threshold": 2.618,
-          "min_value": 1.493
-        }
-      ]
+      "hydro_stations": []
     }
   ],
   "max_warnlevel": 1,
@@ -249,7 +203,7 @@
     "1": 4
   },
   "quality": {
-    "data_age_days": 1,
+    "data_age_days": 0,
     "coverage_pct": 0.9,
     "missing_columns": [
       "vhi"
@@ -271,7 +225,7 @@
   "n_regions_with_vhi_stress": 0,
   "max_vhi_index": 1,
   "discharge": {
-    "n_total": 6,
+    "n_total": 0,
     "n_low": 0,
     "n_very_low": 0,
     "pct_low": 0
